@@ -1,0 +1,20 @@
+---
+interface Props {
+  text: string;
+  label: string;
+}
+const { text, label } = Astro.props;
+---
+
+<section data-prompt-block>
+  <div class="subhead">
+    <h2>{label}</h2>
+    <button type="button" data-copy>
+      복사
+    </button>
+  </div>
+  <p class="script" lang="en">
+    {text}
+  </p>
+  <span role="status" class="sr"></span>
+</section>

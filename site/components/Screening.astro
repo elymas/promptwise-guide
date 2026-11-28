@@ -1,7 +1,22 @@
 ---
+import PromptText from "./PromptText.astro";
 import release from "../data/release.json";
 import "./screening.css";
-type Scene = (typeof release.scenes)[number];
+interface Part {
+  label: string;
+  start: number;
+  prompt: string;
+  note: string;
+}
+interface Reference {
+  file: string;
+  label: string;
+}
+type Scene = Omit<(typeof release.scenes)[number], "parts" | "references"> & {
+  parts: Part[];
+  references: Reference[];
+};
+const groups = Array.from(new Set(release.scenes.map((scene) => scene.group)));
 interface Props {
   current: Scene;
 }
@@ -68,21 +83,74 @@ const number = (n: number) => String(n + 1).padStart(2, "0");
           </div>
           <h1>{current.title}</h1>
           <p class="lede">{current.direction}</p>
-          <section id="prompt">
-            <div class="subhead">
-              <h2>생성 프롬프트</h2>
-              <button type="button" data-copy>
-                복사
-              </button>
+          {current.parts.length > 1 && (
+            <div class="chapters" aria-label="영상 구간">
+              {current.parts.map((part) => (
+                <button type="button" data-seek={part.start}>
+                  {part.label} · {part.start}초
+                </button>
+              ))}
             </div>
-            <p class="script" lang="en">
-              {current.prompt}
-            </p>
-            <span role="status" class="sr"></span>
+          )}
+          <section id="prompt">
+            <PromptText
+              label={
+                current.parts.length > 1 &&
+                current.parts[0].prompt !== current.parts[1].prompt
+                  ? current.parts[0].label + " 프롬프트"
+                  : "생성 프롬프트"
+              }
+              text={current.prompt}
+            />
+            {current.parts
+              .slice(1)
+              .filter((part) => part.prompt !== current.prompt)
+              .map((part) => (
+                <details>
+                  <summary>{part.label} 프롬프트</summary>
+                  <PromptText label={part.label} text={part.prompt} />
+                </details>
+              ))}
+            {current.parts.some((part) => part.note) && (
+              <ul class="edit-notes">
+                {current.parts
+                  .filter((part) => part.note)
+                  .map((part) => (
+                    <li>
+                      {part.label} · {part.note}
+                    </li>
+                  ))}
+              </ul>
+            )}
+            {current.references.length > 0 && (
+              <details>
+                <summary>입력 참조 보기</summary>
+                <div class="references">
+                  {current.references.map((ref) => (
+                    <figure>
+                      <a href={films + ref.file}>
+                        <img
+                          src={films + ref.file}
+                          alt={ref.label}
+                          loading="lazy"
+                        />
+                      </a>
+                      <figcaption>{ref.label}</figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </details>
+            )}
           </section>
           <section class="check">
             <h2>영상에서 볼 점</h2>
             <p>{current.check}</p>
+            {current.topic === "A/B" && (
+              <p class="comparison-note">
+                A와 B는 별도로 생성한 테이크입니다. 구도와 피사체도 달라질 수
+                있습니다.
+              </p>
+            )}
             <p class="observation">
               <strong>이번 테이크</strong> {current.result}
             </p>
@@ -107,9 +175,19 @@ const number = (n: number) => String(n + 1).padStart(2, "0");
           <h2>장면 목록</h2>
           <span>{release.scenes.length}편</span>
         </div>
+        <label class="group-picker">
+          분야{" "}
+          <select data-group>
+            <option value="">전체</option>
+            {groups.map((group) => (
+              <option value={group}>{group}</option>
+            ))}
+          </select>
+        </label>
         <div class="grid">
           {release.scenes.map((scene, i) => (
             <a
+              data-scene-group={scene.group}
               class:list={["tile", { selected: scene.id === current.id }]}
               href={root + "scenes/" + scene.id + "/"}
               aria-current={scene.id === current.id ? "page" : undefined}
@@ -144,25 +222,51 @@ const number = (n: number) => String(n + 1).padStart(2, "0");
       </div>
     </footer>
     <script>
-      const button = document.querySelector<HTMLButtonElement>("[data-copy]");
-      button?.addEventListener("click", async () => {
-        const prompt = document.querySelector(".script")?.textContent;
-        const status = document.querySelector("[role=status]");
-        if (!prompt || !status) return;
-        try {
-          await navigator.clipboard.writeText(prompt);
-          button.textContent = "복사됨";
-          status.textContent = "프롬프트를 복사했습니다.";
-        } catch {
-          const range = document.createRange();
-          range.selectNodeContents(document.querySelector(".script")!);
-          const selection = window.getSelection();
-          selection?.removeAllRanges();
-          selection?.addRange(range);
-          status.textContent = "선택한 프롬프트를 복사하세요.";
-          button.textContent = "텍스트 선택됨";
-        }
-      });
+      document
+        .querySelector("[data-group]")
+        ?.addEventListener("change", (event) => {
+          const group = (event.target as HTMLSelectElement).value;
+          document
+            .querySelectorAll<HTMLElement>("[data-scene-group]")
+            .forEach((tile) => {
+              tile.hidden = Boolean(group && tile.dataset.sceneGroup !== group);
+            });
+        });
+      document
+        .querySelectorAll<HTMLButtonElement>("[data-seek]")
+        .forEach((button) =>
+          button.addEventListener("click", () => {
+            const video = document.querySelector("video");
+            if (!video) return;
+            video.currentTime = Number(button.dataset.seek);
+            video.scrollIntoView({ block: "nearest" });
+            void video.play().catch(() => video.focus());
+          }),
+        );
+      document
+        .querySelectorAll<HTMLButtonElement>("[data-copy]")
+        .forEach((button) =>
+          button.addEventListener("click", async () => {
+            const block = button.closest("[data-prompt-block]");
+            const el = block?.querySelector(".script");
+            const prompt = el?.textContent?.trim();
+            const status = block?.querySelector("[role=status]");
+            if (!prompt || !status) return;
+            try {
+              await navigator.clipboard.writeText(prompt);
+              button.textContent = "복사됨";
+              status.textContent = "프롬프트를 복사했습니다.";
+            } catch {
+              const range = document.createRange();
+              range.selectNodeContents(el!);
+              const selection = window.getSelection();
+              selection?.removeAllRanges();
+              selection?.addRange(range);
+              status.textContent = "선택한 프롬프트를 복사하세요.";
+              button.textContent = "텍스트 선택됨";
+            }
+          }),
+        );
     </script>
   </body>
 </html>

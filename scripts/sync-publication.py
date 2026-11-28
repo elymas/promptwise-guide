@@ -39,7 +39,27 @@ for scene in release['scenes']:
     keys = ('id', 'title', 'topic', 'prompt', 'direction', 'check', 'edit', 'result', 'duration', 'aspect')
     if any(not scene.get(key) for key in keys):
         raise SystemExit(f'Incomplete scene: {slug}')
-    entries.append({key: scene[key] for key in keys})
+    entry = {key: scene[key] for key in keys}
+    entry['group'] = scene.get('group', '첫 공개 장면')
+    entry['parts'] = []
+    entry['references'] = []
+    parts = scene.get('parts', [])
+    if parts:
+        starts = [part['start'] for part in parts]
+        if starts[0] != 0 or starts != sorted(set(starts)) or scene['prompt'] != parts[0]['prompt']:
+            raise SystemExit(f'Check the chapter order or opening prompt: {slug}')
+    for part in parts:
+        if not 0 <= part['start'] < scene['duration'] or not part['label'] or not part['prompt']:
+            raise SystemExit(f'Invalid take: {slug}')
+        entry['parts'].append({key: part[key] for key in ('label', 'start', 'prompt', 'note')})
+    for index, ref in enumerate(scene.get('references', []), 1):
+        name = f'{slug}-ref-{index}.jpg'
+        media = publication / 'films' / name
+        if hashlib.sha256(media.read_bytes()).hexdigest() != ref['sha256']:
+            raise SystemExit(f'Reference differs from reviewed copy: {name}')
+        inputs.append(media)
+        entry['references'].append({'file': name, 'label': ref['label']})
+    entries.append(entry)
     for ext in ('mp4', 'jpg'):
         media = publication / 'films' / f'{slug}.{ext}'
         if hashlib.sha256(media.read_bytes()).hexdigest() != scene['hashes'][ext]:
@@ -50,8 +70,9 @@ destination = SITE / 'release-assets/films'
 destination.mkdir(parents=True, exist_ok=True)
 for media in inputs:
     shutil.copyfile(media, destination / media.name)
+expected = {media.name for media in inputs}
 for stale in destination.iterdir():
-    if stale.suffix in ('.mp4', '.jpg') and stale.stem not in seen:
+    if stale.suffix in ('.mp4', '.jpg') and stale.name not in expected:
         stale.unlink()
 public = {key: release[key] for key in ('sourceDate', 'updatedAt', 'model')}
 public['scenes'] = entries

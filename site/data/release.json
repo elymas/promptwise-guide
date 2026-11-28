@@ -1,8 +1,1259 @@
 {
   "sourceDate": "2026-11-29",
-  "updatedAt": "2026-11-29T08:10:25+09:00",
+  "updatedAt": "2026-11-29T08:45:32+09:00",
   "model": "magi-2",
   "scenes": [
+    {
+      "id": "study-01",
+      "title": "복도 끝 온실",
+      "topic": "A/B",
+      "prompt": "A conservatory attendant stands centered in a greenhouse corridor, ferns and rows of pale seed trays visible. Camera tracks slowly left at eye level. Natural daylight. Silent actor. Place all plants beside the attendant on a single plane. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "온실을 세 겹으로 나눈다. 잎은 렌즈 가장자리에, 사람은 가운데에, 모종판은 복도 끝에 놓고 카메라를 옆으로 민다.",
+      "check": "앞쪽 잎과 뒤쪽 선반을 거리별로 배치했을 때 얼굴을 가리지 않으면서 깊이가 읽히는가",
+      "edit": "편집에서 같은 이동 구간을 멈춰 잎과 사람의 겹침을 나란히 본다.",
+      "result": "A에서도 앞쪽에 화분이 나타납니다. B는 렌즈 가까운 잎이 처음에는 턱까지 겹쳤다가 옆으로 빠지면서 얼굴과 뒤 선반이 드러납니다. 두 판의 인물과 카메라 거리도 달라졌습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "빛·초점·표면",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "A conservatory attendant stands centered in a greenhouse corridor, ferns and rows of pale seed trays visible. Camera tracks slowly left at eye level. Natural daylight. Silent actor. Place all plants beside the attendant on a single plane. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "A conservatory attendant stands centered in a greenhouse corridor, ferns and rows of pale seed trays visible. Camera tracks slowly left at eye level. Natural daylight. Silent actor. Place one fern close to the left lens edge, the attendant in the middle distance, the trays far behind. Keep her face visible. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-02",
+      "title": "컵 너머 수선공",
+      "topic": "A/B",
+      "prompt": "Locked close shot across a watch repairer's bench. White chipped espresso cup in foreground, adult repairer's eyes well behind it. No pan or zoom. Window light, only a soft ticking. Hold sharp focus on the chipped rim from first to last frame. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "수선공의 눈을 보여줄 때 컷을 바꾸지 않는다. 컵의 이가 나간 부분을 첫 초점으로 삼고, 두 번째 판에서만 초점을 뒤로 보낸다.",
+      "check": "카메라를 고정하고 컵에 초점을 유지한 판과 눈으로 초점을 옮긴 판에서, 두 대상의 선명도가 실제로 교대하는가",
+      "edit": "컵의 테두리와 눈동자가 각각 가장 선명해지는 시점을 찾는다.",
+      "result": "A는 컵 테두리를 끝까지 선명하게 둡니다. B에서는 뒤쪽 얼굴이 다가와 약 2~3초에 눈이 선명해지고 컵 앞면이 흐려집니다. 얼굴 위치와 컵의 크기도 달라 순수한 초점 변화 외의 차이가 있습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "빛·초점·표면",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "Locked close shot across a watch repairer's bench. White chipped espresso cup in foreground, adult repairer's eyes well behind it. No pan or zoom. Window light, only a soft ticking. Hold sharp focus on the chipped rim from first to last frame. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "Locked close shot across a watch repairer's bench. White chipped espresso cup in foreground, adult repairer's eyes well behind it. No pan or zoom. Window light, only a soft ticking. Start sharp on the chipped rim. Halfway through rack focus to the repairer's eyes and hold them sharp. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-03",
+      "title": "작업대의 왼쪽 창",
+      "topic": "A/B",
+      "prompt": "A leatherworker examines a seam, looking straight ahead. Fixed medium portrait, gray wall, one soft square light at eye height, same size, steady exposure. Place the light centrally in front of her. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "얼굴을 돌리는 대신 창의 위치를 바꾼다. 정면광과 측면광에서 코 아래와 먼 쪽 볼에 생기는 그림자를 비교한다.",
+      "check": "같은 크기의 광원을 정면에서 옆으로 옮기면 같은 얼굴의 어느 쪽에 그림자가 생기는가",
+      "edit": "화면 왼쪽과 배우의 왼쪽을 구분해서 다음 촬영의 광원 위치를 기록한다.",
+      "result": "A에서는 수선공이 고개를 숙여 볼 아래에 그늘이 생깁니다. B에서는 밝은 사각 광원이 화면 오른쪽 위에 보이고 얼굴도 더 정면을 향합니다. 광원과 얼굴 방향이 함께 달라졌습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "빛·초점·표면",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "A leatherworker examines a seam, looking straight ahead. Fixed medium portrait, gray wall, one soft square light at eye height, same size, steady exposure. Place the light centrally in front of her. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "A leatherworker examines a seam, looking straight ahead. Fixed medium portrait, gray wall, one soft square light at eye height, same size, steady exposure. Place the light on her left, perpendicular to the camera axis. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-04",
+      "title": "종이학의 그림자",
+      "topic": "A/B",
+      "prompt": "A red paper crane on matte ivory card, locked overhead camera. The lamp stays above and to the left. Still set, fixed exposure, no hands. A tiny hard source casts a crisp wing shadow. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "종이학과 바닥 사이에 작은 틈을 남겨 날개의 그림자를 읽는다. 같은 방향에서 광원의 크기만 달리 지시했다.",
+      "check": "광원 위치를 고정하고 겉보기 크기만 바꿨을 때 종이 날개의 그림자 경계가 어떻게 달라지는가",
+      "edit": "그림자 경계를 비교할 때 종이학 높이와 광원 방향도 함께 대조한다.",
+      "result": "A의 날개 아래에 길고 끝이 뾰족한 그림자가 생깁니다. B의 그림자는 경계가 퍼져 짧고 넓게 보입니다. 두 판은 종이학 방향과 화면 크기도 다릅니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "빛·초점·표면",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "A red paper crane on matte ivory card, locked overhead camera. The lamp stays above and to the left. Still set, fixed exposure, no hands. A tiny hard source casts a crisp wing shadow. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "A red paper crane on matte ivory card, locked overhead camera. The lamp stays above and to the left. Still set, fixed exposure, no hands. A broad diffused source casts a soft-edged wing shadow. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-05",
+      "title": "어두운 재킷의 윤곽",
+      "topic": "A/B",
+      "prompt": "Portrait of a still woman in a charcoal jacket against a dark wall. Dim frontal fill keeps the face readable, fixed framing and exposure. Only the frontal fill lights the scene. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "검은 배경 앞 재킷에 가느다란 역광을 더한다. 실루엣을 읽게 하는 빛과 얼굴의 밝기를 따로 살핀다.",
+      "check": "뒤쪽 조명 하나를 더하면 어깨와 벽이 분리되는가. 얼굴 노출도 함께 달라졌는지 본다",
+      "edit": "어깨 윤곽만 밝아지는 구간을 고르고 얼굴 노출이 달라졌다면 함께 적는다.",
+      "result": "B에서는 머리카락과 양 어깨를 따라 가는 밝은 테두리가 벽과 인물을 가릅니다. A는 얼굴이 화면을 크게 채우고 B는 허리까지 잡혀 얼굴 노출을 같은 크기로 대조하기 어렵습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "빛·초점·표면",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "Portrait of a still woman in a charcoal jacket against a dark wall. Dim frontal fill keeps the face readable, fixed framing and exposure. Only the frontal fill lights the scene. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "Portrait of a still woman in a charcoal jacket against a dark wall. Dim frontal fill keeps the face readable, fixed framing and exposure. Keep the fill and add a narrow backlight grazing the hair and shoulders. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-06",
+      "title": "빗줄기가 보이는 정류장",
+      "topic": "A/B",
+      "prompt": "Rain falls steadily behind the empty bench at a dark bus shelter. Locked view from across the street, black background and fine raindrops. Only rain on metal. Light the falling rain from the camera side. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "정류장 지붕을 배경으로 빗줄기를 찍는다. 카메라 쪽에서 비춘 빗방울과 뒤에서 빛을 받은 빗방울의 대비를 본다.",
+      "check": "같은 비를 앞과 뒤에서 비출 때 얇은 빗줄기가 배경에서 얼마나 드러나는가",
+      "edit": "비의 양과 배경 밝기까지 바뀐 테이크는 조명만의 차이로 해석하기 어렵다.",
+      "result": "A는 지붕 위 가로등 주변과 유리 뒤에 가는 빗줄기가 보입니다. B는 지붕 밑 흰 등과 젖은 바닥이 밝아집니다. 정류장 구조와 구도도 바뀌어 조명 방향만으로 빗줄기 차이를 설명하기 어렵습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "빛·초점·표면",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "Rain falls steadily behind the empty bench at a dark bus shelter. Locked view from across the street, black background and fine raindrops. Only rain on metal. Light the falling rain from the camera side. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "Rain falls steadily behind the empty bench at a dark bus shelter. Locked view from across the street, black background and fine raindrops. Only rain on metal. Light the same rain from behind, aimed toward the camera. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-07",
+      "title": "청색 창과 주황 등",
+      "topic": "한 컷",
+      "prompt": "Blue evening window light illuminates a tailor on the left; a warm orange table lamp glows on a shelf at right. Slowly slide the camera a handspan sideways. Keep the face cool and the shelf warm. One shot, quiet workroom sound. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "찬 창빛은 재봉사의 얼굴에, 따뜻한 조명은 뒤 선반에 배정한다. 카메라가 옆으로 움직여도 두 영역이 구분되는지 본다.",
+      "check": "얼굴을 비추는 빛과 뒤쪽 실내등 색이 카메라 이동 중에도 각 영역에 남는가",
+      "edit": "얼굴이 두 광원 사이를 지날 경우 색이 바뀌는 지점을 다음 컷에도 이어 준다.",
+      "result": "창의 푸른빛은 뒤 벽에 남고 카메라가 오른쪽으로 이동하면서 선반의 주황 램프가 드러납니다. 인물이 화면 왼쪽으로 빠져 마지막에는 얼굴의 색을 비교하기 어렵습니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "빛·초점·표면",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-08",
+      "title": "밤 세탁소의 두 질감",
+      "topic": "A/B",
+      "prompt": "Locked wide shot of an empty late-night laundromat, pale towels rotating slowly in a round dryer, amber light on the glass. Fixed exposure. Clean fine-grained image, tight highlights. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "세탁기 유리의 밝은 띠와 수건의 올을 같은 구도에 넣는다. 입자와 빛 번짐이 재질을 어떻게 바꾸는지 비교한다.",
+      "check": "같은 장면에서 입자와 하이라이트 번짐을 바꿔 천의 감촉을 비교한다. 인물·구도가 달라진 부분도 기록한다",
+      "edit": "근접 화면에서 번짐이 천의 윤곽을 흐리는지 보고 원거리 화면에서도 확인한다.",
+      "result": "A는 유리문 코앞에서 노란 천의 접힌 부분과 금속 테두리의 반사를 잡습니다. B는 세탁기 전체와 바닥 반사까지 보여줍니다. 천이 작아져 화면에서 느끼는 질감 차이를 입자와 번짐만으로 분리하기 어렵습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "빛·초점·표면",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "Locked wide shot of an empty late-night laundromat, pale towels rotating slowly in a round dryer, amber light on the glass. Fixed exposure. Clean fine-grained image, tight highlights. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "Locked wide shot of an empty late-night laundromat, pale towels rotating slowly in a round dryer, amber light on the glass. Fixed exposure. Coarse visible film grain and a soft halo around the highlights. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-09",
+      "title": "책장 사이로 다가가기",
+      "topic": "A/B",
+      "prompt": "A woman stands still at the end of an aisle, red book spines close to the lens, tall window behind her. Move from a medium-wide view to a medium close view over six seconds. Straight centerline. Use a lens zoom; the tripod stays planted. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "책등과 창문 사이에 선 인물에게 다가간다. 렌즈로 확대하는 판과 카메라가 통로를 지나가는 판을 잇는다.",
+      "check": "같은 인물 크기로 끝나는 줌과 전진 돌리에서 앞 책장·뒤 창문의 상대 위치가 달라지는가",
+      "edit": "마지막 인물 크기를 맞춘 뒤 같은 책등이 창문을 얼마나 가렸는지 본다.",
+      "result": "두 판 모두 인물이 커집니다. B에서는 시작할 때 렌즈 앞을 막던 책등과 위 선반이 크게 움직여 밖으로 빠지고 창이 드러납니다. A도 책과 얼굴의 배치가 조금 변해 완전한 고정 줌으로 보기는 어렵습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "카메라와 공간",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "A woman stands still at the end of an aisle, red book spines close to the lens, tall window behind her. Move from a medium-wide view to a medium close view over six seconds. Straight centerline. Use a lens zoom; the tripod stays planted. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "A woman stands still at the end of an aisle, red book spines close to the lens, tall window behind her. Move from a medium-wide view to a medium close view over six seconds. Straight centerline. Dolly the camera physically forward; hold lens focal length constant. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-10",
+      "title": "화병 주위를 도는 카메라",
+      "topic": "한 컷",
+      "prompt": "A cobalt vase stands on a plinth, a small chip faces the viewer. Slide the camera clockwise on an arc around it by thirty degrees. Keep the vase still and centered; the shelf behind shifts sideways. Single eye-level shot. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "이 빠진 푸른 화병을 고정해 두고 카메라만 호를 그린다. 화병과 뒤 선반의 모서리를 기준점으로 삼는다.",
+      "check": "화병 크기를 유지하며 뒤 선반이 옆으로 밀리는가. 화병 자체가 돌아가는지도 본다",
+      "edit": "배경의 이동과 화병 표면의 변화가 한 시점 이동으로 설명되는지 본다.",
+      "result": "파란 화병 높이는 거의 일정한 채 선반 기둥과 받침대 모서리가 옆으로 움직입니다. 화병에 비친 흰 점도 옮겨가지만 몸통이 좌우 대칭이라 물체 자체의 회전 여부는 단정하기 어렵습니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "카메라와 공간",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-11",
+      "title": "담 너머의 정원",
+      "topic": "한 컷",
+      "prompt": "Start outside an ochre garden wall, only tree crowns visible. Lift the camera vertically on a crane until a winding pale path behind the wall appears. Maintain a level horizon and fixed focal length. Quiet garden ambience. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "처음에는 담 너머 나무 끝만 보여준다. 카메라 높이가 올라가면 담 뒤의 길이 새로 보이도록 설계했다.",
+      "check": "카메라가 올라갈 때 앞 담에 가려졌던 길이 드러나는가. 고개만 위로 젖힌 화면과 구별할 수 있는가",
+      "edit": "담 윗선이 화면 어디로 내려오는지, 길 바닥이 얼마나 드러나는지 확인한다.",
+      "result": "처음에는 담이 화면 아래 절반을 가립니다. 담 윗선이 아래로 빠지면서 중앙 기둥 너머로 굽은 길의 바닥까지 드러나 높이 변화를 확인할 수 있습니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "카메라와 공간",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-12",
+      "title": "다가오는 우편배달부",
+      "topic": "A/B",
+      "prompt": "An adult postal worker walks three steps toward a camera in a green doorway. Eye-level locked tripod, chest-height frame, door jambs visible at both sides. Hold that fixed composition. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "문틀을 고정 기준으로 두고 우편배달부만 앞으로 걷게 한다. 두 번째 판에서 금지할 카메라 움직임을 구체화했다.",
+      "check": "인물이 다가올 때 고정 지시를 보강한 판에서 문틀 위치가 덜 움직이는가",
+      "edit": "시작과 끝의 문틀 모서리를 겹쳐 보고 몸이 커지는 것과 프레임 이동을 구분한다.",
+      "result": "두 판 모두 배달부가 커지는 동안 양쪽 문틀은 화면 가장자리 부근에 남습니다. 고정 지시를 더한 B에서도 큰 흔들림은 없지만 A가 이미 안정적입니다. 문 색과 모자 유무는 다릅니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "카메라와 공간",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "An adult postal worker walks three steps toward a camera in a green doorway. Eye-level locked tripod, chest-height frame, door jambs visible at both sides. Hold that fixed composition. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "An adult postal worker walks three steps toward a camera in a green doorway. Eye-level locked tripod, chest-height frame, door jambs visible at both sides. Hold that fixed composition. No dolly, pan, tilt, zoom or reframing during the approach. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-13",
+      "title": "서랍 안에서 맞는 아침",
+      "topic": "한 컷",
+      "prompt": "Point of view from the back of a desk drawer looking out between pencils. A hand pulls the drawer open, runners slide beneath the stationary camera mounted inside the drawer; a band of morning light widens. One shot, wood scraping. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "연필 뒤에 카메라를 둔다. 서랍을 당기는 손, 레일, 안으로 들어오는 빛이 모두 같은 위치에서 보여야 한다.",
+      "check": "사람이 서랍을 열 때 손·레일·빛이 같은 관찰 위치를 설명하는가",
+      "edit": "손이 카메라를 통과하거나 레일의 진행 방향이 바뀌는 프레임을 확인한다.",
+      "result": "아래쪽 연필은 제자리에 남고 오른쪽에서 들어온 손이 나무 패널을 옆으로 밀자 햇빛이 들어옵니다. 서랍 전체가 레일을 따라 관찰자와 함께 빠지는 움직임은 뚜렷하지 않습니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "카메라와 공간",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-14",
+      "title": "렌즈가 옆으로 갈 때",
+      "topic": "A/B",
+      "prompt": "A portrait sitter in an olive studio. Camera tracks forty centimeters to the right; shoulders and head stay still, eyes clearly visible. One medium close shot. Her eyes keep following the moving lens. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "카메라가 옆으로 갈 때 시선의 목표만 바꾼다. 렌즈를 따라가는 눈과 처음의 한 지점을 계속 보는 눈을 비교한다.",
+      "check": "같은 횡이동에서 렌즈를 계속 보는 눈과 제자리에 있는 상대를 보는 눈이 구분되는가",
+      "edit": "코와 귀의 위치도 대조해 고개 회전을 눈동자의 이동으로 읽지 않도록 한다.",
+      "result": "A의 인물은 정면에 서서 렌즈 쪽을 계속 봅니다. B에서는 창과 벽 장식이 왼쪽으로 밀리는 동안 눈이 화면 왼쪽에 머뭅니다. A의 배경은 단순해 같은 양의 횡이동이 있었는지는 판별하기 어렵습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "카메라와 공간",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "A portrait sitter in an olive studio. Camera tracks forty centimeters to the right; shoulders and head stay still, eyes clearly visible. One medium close shot. Her eyes keep following the moving lens. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "A portrait sitter in an olive studio. Camera tracks forty centimeters to the right; shoulders and head stay still, eyes clearly visible. One medium close shot. Her eyes stay on the same wall hook behind the original lens position as the camera moves. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-15",
+      "title": "붉은 자전거와 흰 자전거",
+      "topic": "연결",
+      "prompt": "Two adult cyclists ride slowly along a canal, a red bicycle leads, a white one follows. Calm daylight, bells and tires only. Side view, both travel left to right, hold the red bicycle half a length ahead. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "빨간 자전거가 반 대 앞서 달린다. 옆에서 보던 두 사람을 앞에서 다시 만나 진행 순서가 이어지는지 본다.",
+      "check": "옆모습에서 정면으로 바꿔도 두 사람의 앞뒤 순서와 실제 진행 방향을 복원할 수 있는가",
+      "edit": "첫 컷 끝의 간격과 다음 컷 첫 구도의 앞뒤 순서를 대조한다.",
+      "result": "옆모습에서는 두 대가 오른쪽으로 나란히 진행하고 물에 비친 바퀴도 따라갑니다. 정면으로 바뀌면 화면 오른쪽 자전거가 반 바퀴가량 먼저 다가옵니다. 첫 컷의 자전거가 작아 색만으로 선두를 식별하기는 어렵습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "카메라와 공간",
+      "parts": [
+        {
+          "label": "컷 1",
+          "start": 0,
+          "prompt": "Two adult cyclists ride slowly along a canal, a red bicycle leads, a white one follows. Calm daylight, bells and tires only. Side view, both travel left to right, hold the red bicycle half a length ahead. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "컷 2",
+          "start": 6.0,
+          "prompt": "Two adult cyclists ride slowly along a canal, a red bicycle leads, a white one follows. Calm daylight, bells and tires only. New front-facing angle, camera facing the approaching pair. Preserve the same order and costumes; the red bicycle arrives first. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": [
+        {
+          "file": "study-15-ref-1.jpg",
+          "label": "앞 테이크에서 추출한 연결 참조"
+        }
+      ]
+    },
+    {
+      "id": "study-16",
+      "title": "바람개비의 날개 끝",
+      "topic": "A/B",
+      "prompt": "Fixed view of a scarlet pinwheel turning once per second beside a gray wall in a steady breeze. Same real-time speed throughout. A short shutter exposure freezes crisp tips in each frame. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "붉은 바람개비를 일정한 속도로 돌리고 셔터 묘사만 바꾼다. 날개 끝의 윤곽을 짧은 노출과 긴 노출로 비교한다.",
+      "check": "회전 속도와 프레임레이트를 고정하고 셔터 묘사만 바꾸면 날개 끝의 잔상이 달라지는가",
+      "edit": "실제 회전 속도가 비슷한 구간을 골라 잔상 길이를 비교한다.",
+      "result": "A에서는 붉은 날개 끝과 벽 그림자의 형태가 남습니다. B에서는 회전 둘레를 따라 밝은 원이 생기고 날개 수와 배경도 달라집니다. 연속된 고리는 보이지만 셔터만으로 생긴 잔상이라고 보기 어렵습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "카메라와 공간",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "Fixed view of a scarlet pinwheel turning once per second beside a gray wall in a steady breeze. Same real-time speed throughout. A short shutter exposure freezes crisp tips in each frame. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "Fixed view of a scarlet pinwheel turning once per second beside a gray wall in a steady breeze. Same real-time speed throughout. A long shutter exposure leaves broad motion trails on the blade tips. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-17",
+      "title": "손끝이 누른 리넨",
+      "topic": "한 컷",
+      "prompt": "Macro close shot of one fingertip touching folded oatmeal linen on a wooden table. The fingertip presses once, compressing the fabric locally, pauses, then lifts. Hold on the relaxing crease. Fixed side light and real time, fabric sound. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "리넨 한 점을 손끝으로 누른다. 원단이 눌리는 위치와 손을 뗀 뒤 주름이 풀리는 시간을 한 컷에 담는다.",
+      "check": "손끝이 닿은 곳에 주름이 생기고 손을 뗀 뒤 풀리는가. 열쇠 인계와 달리 표면 변형을 본다",
+      "edit": "옆광이 만들어 준 주름 그림자를 접촉 직전과 직후에 대조한다.",
+      "result": "손가락 아래의 천이 움푹 들어가고 약 4초에는 손이 화면에서 빠집니다. 손이 떠난 뒤에도 깊은 자국이 남아, 주름이 펴지는 마지막 단계는 약합니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "접촉과 눈에 보이는 물리",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-18",
+      "title": "장화 한 발과 물결",
+      "topic": "한 컷",
+      "prompt": "Ground-level view of one yellow rain boot stepping into a shallow puddle. Start before contact. Sole lands, droplets rise at its edge, concentric ripples spread afterward. Fixed camera. One synchronized wet footfall, then dripping. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "장화의 밑창과 수면이 같은 프레임에 보이도록 카메라를 낮춘다. 착지, 물방울, 파문이 차례로 나타나는지 본다.",
+      "check": "발이 물에 닿는 프레임, 물 튀김, 착지음이 어떤 순서로 발생하는가",
+      "edit": "착지 프레임에서 잠시 멈춘 뒤 오디오를 켜고 물소리가 따라붙는 지점을 듣는다.",
+      "result": "처음에는 장화 밑창과 반사 사이에 틈이 있고 약 2~3초에 물방울이 튑니다. 그 뒤 물결이 옆으로 퍼집니다. 음량이 크게 튀는 곳은 약 1.8초와 2.5초로, 접촉 주변에 소리가 두 번 두드러집니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "접촉과 눈에 보이는 물리",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-19",
+      "title": "입김이 남은 차창",
+      "topic": "한 컷",
+      "prompt": "Close shot of a traveler breathing onto a cold train window. A small patch of fine condensation forms on the glass, partially veils a distant platform, then thins at its edge. Keep the reflection visible and the camera still. Quiet breath. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "창 너머 승강장을 보이게 둔 채 입김을 불게 한다. 물기가 생기는 표면과 뒤로 비치는 공간을 함께 읽는다.",
+      "check": "투명한 유리에 수증기가 맺혔다 사라질 때 배경과 반사가 비치는가",
+      "edit": "입김이 가장 짙은 때와 옅어질 때 같은 배경선이 보이는지 확인한다.",
+      "result": "빗방울이 맺힌 유리 뒤로 선로가 계속 비칩니다. 입 앞쪽의 둥근 김은 초반부터 보이고 3초 부근에 옅어져 뒤 풍경이 다시 또렷해집니다. 새 김이 처음 맺히는 순간은 분명하지 않습니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "접촉과 눈에 보이는 물리",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-20",
+      "title": "렌즈 위의 빗방울",
+      "topic": "한 컷",
+      "prompt": "View through a rain-wet lens as a blue bicycle rolls past. A large drop stays at the upper left at the same screen coordinate. A soft cloth crosses the lens once and leaves a clear track. One continuous shot. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "움직이는 자전거 앞에 렌즈 물방울을 놓는다. 물방울이 화면에 붙어 있는 동안 배경이 지나가고 천이 그 자리를 닦는다.",
+      "check": "배경이 움직여도 방울은 같은 화면 좌표에 있고 천이 지난 자리부터 닦이는가",
+      "edit": "물방울 좌표와 천이 지난 방향을 따로 확인한다.",
+      "result": "큰 방울은 자전거가 뒤를 통과할 때도 화면 왼쪽 위에 남습니다. 오른쪽에서 천을 댄 뒤 가운데 띠의 방울이 사라지고 바로 아래쪽에는 그대로 남아 닦인 경계가 보입니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "접촉과 눈에 보이는 물리",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-21",
+      "title": "눈가에 고인 한 방울",
+      "topic": "한 컷",
+      "prompt": "Tight profile of an adult actor, soft gray light, gaze fixed. Start with a dry cheek. A single clear tear gathers along the lower eyelid, rolls once down the cheek and leaves a fine damp track. Fixed camera, quiet breathing. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "마른 뺨에서 시작해 한 방울이 고이고 흘러 자국을 남기게 했다. 조명과 얼굴 각도를 고정해 작은 변화를 본다.",
+      "check": "눈꺼풀에 고임 → 뺨으로 이동 → 젖은 흔적의 순서와 얼굴 동일성을 확인한다",
+      "edit": "눈꺼풀, 뺨 한가운데, 턱 쪽을 차례로 확대해 물방울이 끊기지 않는지 본다.",
+      "result": "같은 옆얼굴에서 눈 아래의 작은 반사가 가는 줄로 길어지고, 후반에는 뺨 아래까지 젖은 자국이 이어집니다. 인물의 코와 턱 윤곽은 크게 바뀌지 않습니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "접촉과 눈에 보이는 물리",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-22",
+      "title": "국수 한 가닥의 길이",
+      "topic": "A/B",
+      "prompt": "Macro tabletop view of chopsticks lifting a single thick noodle from a blue bowl toward an adult's mouth. Show the visible noodle shorten progressively. Keep the bowl, background and stick direction consistent with the references. Use the first and final state images as the two endpoints. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "파란 그릇과 젓가락을 고정한 뒤 면이 짧아지는 구간을 본다. 같은 시작·끝 참조에 중간 길이 참조를 한 장 더한 결과와 비교한다.",
+      "check": "시작·끝 상태만 준 경우와 중간 상태를 추가한 경우에 국수가 점차 짧아지는가",
+      "edit": "각 참조에서 그릇 테두리와 젓가락 방향을 맞춰 보고 중간 길이가 실제 동작으로 이어지는지 확인한다.",
+      "result": "두 판 모두 비슷한 파란 그릇에서 시작해 6초 안에 면이 입 안으로 사라집니다. B는 약 4~5초에 면 끝이 그릇에서 떨어져 짧아지는 단계가 더 잘 보입니다. 두 판 모두 면 여러 가닥이 붙어 보입니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "접촉과 눈에 보이는 물리",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "Macro tabletop view of chopsticks lifting a single thick noodle from a blue bowl toward an adult's mouth. Show the visible noodle shorten progressively. Keep the bowl, background and stick direction consistent with the references. Use the first and final state images as the two endpoints. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "Macro tabletop view of chopsticks lifting a single thick noodle from a blue bowl toward an adult's mouth. Show the visible noodle shorten progressively. Keep the bowl, background and stick direction consistent with the references. Use the same first and final state images as the endpoints. At the midpoint match the extra half-length noodle reference before continuing. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": [
+        {
+          "file": "study-22-ref-1.jpg",
+          "label": "시작 상태"
+        },
+        {
+          "file": "study-22-ref-2.jpg",
+          "label": "종료 상태"
+        },
+        {
+          "file": "study-22-ref-3.jpg",
+          "label": "중간 상태"
+        }
+      ]
+    },
+    {
+      "id": "study-23",
+      "title": "손바닥 위의 미니어처 찻잔",
+      "topic": "한 컷",
+      "prompt": "A tiny white cup with a blue handle rests in an open adult palm. Its width equals one fingertip. The hand turns slightly toward the camera to reveal the handle on its right. Keep scale constant; no additional cups. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "찻잔의 폭을 손가락 한 마디에 묶었다. 손바닥이 돌아갈 때도 크기와 파란 손잡이의 위치를 함께 관찰한다.",
+      "check": "손가락 폭을 크기 기준으로 지정했을 때 다른 각도에서도 잔의 크기와 손잡이 방향이 유지되는가",
+      "edit": "손가락 폭을 기준으로 돌기 전후의 잔 크기를 비교한다.",
+      "result": "잔이 손바닥 안에 머무는 동안 파란 손잡이가 왼쪽 가장자리에서 잔 앞면 쪽으로 돌아옵니다. 잔의 폭은 손가락 하나보다 넓게 보여 미니어처의 크기 지시는 약하게 나타납니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "접촉과 눈에 보이는 물리",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-24",
+      "title": "바람에 들린 영수증",
+      "topic": "한 컷",
+      "prompt": "Quiet counter with a receipt, heavy mug and closed ledger. A narrow draft lifts only the slip of paper. Begin locked, then tilt slightly upward only after the paper rises. Mug and ledger stay anchored. Paper rustle. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "바람이 가게 영수증을 들어 올린 뒤에만 카메라가 따라간다. 머그와 장부는 움직임의 기준으로 남긴다.",
+      "check": "종이 한 장이 들린 다음에만 카메라가 반응하는가. 주변 소품까지 동시에 움직이는지 본다",
+      "edit": "종이가 먼저 움직인 때와 프레임이 움직인 때의 순서를 비교한다.",
+      "result": "약 3초까지 컵과 수첩 사이 영수증이 테이블에 붙어 있습니다. 종이 끝이 먼저 일어선 뒤 구도가 위로 움직이고, 마지막에는 종이가 수첩 위에 걸립니다. 컵과 수첩은 제자리입니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "접촉과 눈에 보이는 물리",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-25",
+      "title": "웃음을 참는 사진사",
+      "topic": "A/B",
+      "prompt": "Close face of an adult photographer after the subject makes a joke. Same fixed camera and warm light. Brief smile then recover, no speech. She politely raises just the corners of her lips and lowers them again. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "농담을 들은 사진사의 얼굴을 가까이 둔다. 예의상 짓는 미소와 참으려던 웃음에서 볼·눈가·입의 순서를 비교한다.",
+      "check": "같은 계기에 의례적인 미소와 참다 새어 나오는 미소를 지시해 볼·눈가·입의 시작과 회복을 비교한다",
+      "edit": "미소가 가장 커진 장면 외에 얼굴이 풀리는 마지막 구간도 남긴다.",
+      "result": "A는 입꼬리가 서서히 올라갔다가 끝에서 제자리로 돌아옵니다. B는 처음부터 한쪽 입꼬리에 미소가 있고, 뒤로 갈수록 볼과 눈가가 함께 접히며 잠깐 이가 보입니다. 얼굴과 시작 표정도 다릅니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "연기·대화·소리",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "Close face of an adult photographer after the subject makes a joke. Same fixed camera and warm light. Brief smile then recover, no speech. She politely raises just the corners of her lips and lowers them again. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "Close face of an adult photographer after the subject makes a joke. Same fixed camera and warm light. Brief smile then recover, no speech. She suppresses a genuine laugh; cheeks rise, eyes crease, then a closed-lip smile escapes before settling. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-26",
+      "title": "“왔구나”의 두 가지 뜻",
+      "topic": "A/B",
+      "prompt": "An adult Korean woman in a doorway says exactly one short line in Korean, “왔구나.” Same fixed portrait, no music or subtitles. Leave a little silence afterward. She recognizes a friend with relief; a soft downward cadence, jaw relaxes. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "같은 한국어 한마디를 안도와 경계로 읽힌다. 어미가 떨어지는 방식, 발화 전의 숨, 턱이 풀리는 시점을 함께 본다.",
+      "check": "같은 한국어 한마디에서 안도와 경계가 강세·쉼·턱의 움직임으로 구분되는가",
+      "edit": "두 테이크의 음량을 비슷하게 듣고 말의 내용과 감정 전달을 별도로 판단한다.",
+      "result": "두 테이크 모두 자동 전사에서 “왔구나”로 잡힙니다. A는 활짝 웃으며 입을 크게 열고 음량의 정점도 더 큽니다. B는 미간을 모으고 턱을 굳힌 채 짧게 입을 움직입니다. 인물과 문간의 밝기도 달라졌습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "연기·대화·소리",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "An adult Korean woman in a doorway says exactly one short line in Korean, “왔구나.” Same fixed portrait, no music or subtitles. Leave a little silence afterward. She recognizes a friend with relief; a soft downward cadence, jaw relaxes. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "An adult Korean woman in a doorway says exactly one short line in Korean, “왔구나.” Same fixed portrait, no music or subtitles. Leave a little silence afterward. She recognizes someone unexpected with caution; a restrained, tense cadence and a held jaw. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-27",
+      "title": "질문이 끝난 뒤의 한 박자",
+      "topic": "한 컷",
+      "prompt": "Static side two-shot of two adults at a cafe, both mouths clearly visible. The woman asks in Korean “준비됐어요?” The man listens with lips closed through her final syllable. A silent beat. Then he answers “네, 됐어요.” She listens without speaking. No music or text. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "두 입이 모두 보이는 옆자리 구도에서 짧은 한국어 문답을 촬영한다. 질문이 끝나야 상대가 한 박자 쉬고 답한다.",
+      "check": "두 성인이 마주 앉아 한 명씩 말한다. 마지막 음절, 듣는 사람의 닫힌 입, 대답의 첫 음절을 대조한다",
+      "edit": "질문자의 마지막 음절과 다음 화자의 첫 음절 사이로 편집점을 옮겨 본다.",
+      "result": "두 사람이 마주 앉은 구도가 이어집니다. 자동 전사에서는 “준비됐어요?”가 약 1초에 끝나고 다음 발화는 약 2.8초에 시작했습니다. 답변은 “네, 네, 됐어요”로 잡혀 지정 문장보다 ‘네’가 한 번 더 들릴 가능성이 있습니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "연기·대화·소리",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-28",
+      "title": "같은 소리를 늦게 들은 두 사람",
+      "topic": "한 컷",
+      "prompt": "Two adult librarians at the same desk. One gentle chime from a door. The nearer librarian turns first. Her colleague watches her glance, pauses, then turns toward the door. Held two-shot, quiet library. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "도서관 문종에 한 사람만 먼저 고개를 든다. 옆 사람이 소리보다 동료의 시선을 계기로 뒤따라 돌아보는 장면이다.",
+      "check": "한 명이 먼저 돌아보고, 다른 한 명은 그 사람의 시선을 본 뒤 반응하는가",
+      "edit": "두 사람이 동시에 움직였는지 첫 고개 회전의 프레임을 비교한다.",
+      "result": "음량은 약 0.3초에 가장 크게 올라갔다가 줄어듭니다. 앞자리 사서는 먼저 창 쪽으로 고개를 돌리고 뒤 사서는 약 4초 이후에 같은 쪽으로 따라봅니다. 두 반응 사이에 시차가 보입니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "연기·대화·소리",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-29",
+      "title": "어깨 너머에서 돌아온 얼굴",
+      "topic": "연결",
+      "prompt": "Two adults sit opposite at the same small table, quiet conversation without speech. Warm light from the same window. Maintain screen direction and the same clothing. Over the left shoulder see the listener's face; cut to the opposite over-shoulder view as the partner smiles. Hold the new expression. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "한 테이블의 두 성인을 상대의 어깨 너머로 번갈아 본다. 앞 테이크를 참조해 자리·빛을 이어 가면서 되돌아온 표정도 본다.",
+      "check": "두 앵글을 재사용했을 때 대화 축·조명이 유지되는가. 되돌아온 컷에서 표정도 초기화되는지 본다",
+      "edit": "돌아온 앵글에서 처음의 표정으로 되감기는지 확인하고 쓸 구간을 고른다.",
+      "result": "두 앵글을 참조한 뒤에도 남자는 화면 왼쪽, 여자는 오른쪽에 남고 창의 따뜻한 빛도 이어집니다. 되돌아온 남자는 눈을 내린 자세로 다시 시작합니다. 맞은편 여자의 미소는 이어지지만 뒤 컷에서는 고개를 숙입니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "연기·대화·소리",
+      "parts": [
+        {
+          "label": "컷 1",
+          "start": 0,
+          "prompt": "Two adults sit opposite at the same small table, quiet conversation without speech. Warm light from the same window. Maintain screen direction and the same clothing. Over the left shoulder see the listener's face; cut to the opposite over-shoulder view as the partner smiles. Hold the new expression. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "컷 2",
+          "start": 6.0,
+          "prompt": "Two adults sit opposite at the same small table, quiet conversation without speech. Warm light from the same window. Maintain screen direction and the same clothing. Return to the first over-shoulder composition as the listener notices the smile. Cut to the opposite angle again; keep the smile rather than resetting it. Use the first image to anchor the opening angle and the second to anchor the reverse angle. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": [
+        {
+          "file": "study-29-ref-1.jpg",
+          "label": "첫 번째 앵글"
+        },
+        {
+          "file": "study-29-ref-2.jpg",
+          "label": "맞은편 앵글"
+        }
+      ]
+    },
+    {
+      "id": "study-30",
+      "title": "벨 소리와 닫히는 눈",
+      "topic": "편집 비교",
+      "prompt": "Locked close portrait of an adult desk clerk. Hold the eyes open initially, then blink once firmly halfway through the shot and settle. Silent room, no bell or music. The bell will be added in editing. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "하나의 얼굴 영상을 두 번 사용하고 편집에서 같은 종소리의 위치만 옮겼다. 눈을 감는 동작이 어느 쪽에서 반응처럼 들리는지 비교한다.",
+      "check": "같은 영상에서 소리 위치만 옮겨 어떤 프레임에서 반응의 계기가 읽히는지 듣는다",
+      "edit": "먼저 소리를 끄고 깜빡임을 본 뒤, 소리를 켜고 두 구간을 다시 듣는다.",
+      "result": "직원은 약 2.3초에 눈을 감고 약 4초부터 다시 뜹니다. 같은 6초 영상을 반복해 A에서는 2초에, B에서는 3초에 벨을 넣었습니다. A에서는 소리가 눈을 감기 직전에, B에서는 이미 감은 뒤에 옵니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "연기·대화·소리",
+      "parts": [
+        {
+          "label": "편집 A",
+          "start": 0,
+          "prompt": "Locked close portrait of an adult desk clerk. Hold the eyes open initially, then blink once firmly halfway through the shot and settle. Silent room, no bell or music. The bell will be added in editing. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": "깜빡임에 앞서 종이 울리는 편집"
+        },
+        {
+          "label": "편집 B",
+          "start": 6.0,
+          "prompt": "Locked close portrait of an adult desk clerk. Hold the eyes open initially, then blink once firmly halfway through the shot and settle. Silent room, no bell or music. The bell will be added in editing. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": "같은 영상에서 종소리만 뒤로 옮긴 편집"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-31",
+      "title": "태연한 분실물 담당자",
+      "topic": "한 컷",
+      "prompt": "An unflappable clerk stamps blank baggage labels at a measured pace. A tiny toy duck rolls into frame. His hand pauses for one beat; face stays composed. He resumes stamping. Fixed wide shot, paper and rubber stamp sounds. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "분실물 창구에서 도장을 찍던 손 앞에 장난감 오리가 굴러온다. 평소 속도가 한 번 끊기는 것만으로 웃음이 생기는지 본다.",
+      "check": "일정한 손동작이 딱 한 번 멈출 때 장면의 의미가 바뀌는가. 표정을 과장한 테이크와 구별해 기록한다",
+      "edit": "손이 멈추기 전의 반복을 충분히 남겨 관객이 원래 박자를 알게 한다.",
+      "result": "오리가 화면 아래에 들어와 책상 앞을 지나갈 때에도 담당자는 정면 자세를 유지합니다. 도장을 든 손이 중간에 머물렀다가 다시 내려오고, 얼굴에는 크게 놀라는 변화가 보이지 않습니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "연기·대화·소리",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-32",
+      "title": "안경을 벗고 내쉬는 숨",
+      "topic": "한 컷",
+      "prompt": "Close-up of a tired watchmaker removing her glasses, looking at a finished dial. One audible relieved exhale; only after breathing out do the lips and cheeks soften. Hold the expression. Fixed frame, quiet workshop. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "안경을 벗은 시계공이 완성된 시곗판을 보고 숨을 내쉰다. 숨이 끝난 뒤 입과 볼이 풀리는 작은 반응을 담는다.",
+      "check": "안도의 숨 뒤 입술·뺨이 풀리는 순서와 호흡음이 작은 화면에서도 맞물리는가",
+      "edit": "안경을 벗는 동작과 표정이 겹쳐 보이면 얼굴이 다시 드러난 프레임부터 확인한다.",
+      "result": "안경을 내린 뒤 입을 열고 눈을 감습니다. 약 2.8초에 커지는 소리는 자동 음향 분류에서도 한숨으로 잡혔습니다. 이어 입이 닫히면서 볼이 올라가 미소가 남습니다. 마지막에는 시선이 완성한 시계 아래로 떨어집니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "연기·대화·소리",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-33",
+      "title": "돌아서도 같은 앞치마",
+      "topic": "연결",
+      "prompt": "Use the face photo for this adult's identity and the two garment drawings for the front and back construction of her rust apron. Single cream pocket on front, crossed cream ties at back. Frame waist to head. Show the front pocket as she smooths the apron, then turns a quarter to her left. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "자체 가상 인물 사진과 앞치마 앞·뒤 도안을 나눠 썼다. 한쪽 주머니와 등 쪽 끈을 단서로 몸이 돌아간 뒤 같은 옷인지 본다.",
+      "check": "얼굴과 의상 앞·뒤 참조에 역할을 나눈 뒤 주머니·끈이 같은 위치에 남고 시트 배경이 사라지는가",
+      "edit": "앞 컷의 마지막 몸 각도와 뒤 컷 시작에서 끈이 붙는 위치를 대조한다.",
+      "result": "첫 컷에서 밝은 앞주머니가 보이고 인물이 돌면 등에 교차한 끈이 나타납니다. 다음 컷에서도 끈은 X자로 남지만 앞주머니 높이와 크기는 달라지며 자세가 다시 정면에서 시작합니다. 도안의 평면 배경은 보이지 않습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "인물·참조·연속성",
+      "parts": [
+        {
+          "label": "컷 1",
+          "start": 0,
+          "prompt": "Use the face photo for this adult's identity and the two garment drawings for the front and back construction of her rust apron. Single cream pocket on front, crossed cream ties at back. Frame waist to head. Show the front pocket as she smooths the apron, then turns a quarter to her left. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "컷 2",
+          "start": 6.0,
+          "prompt": "Use the face photo for this adult's identity and the two garment drawings for the front and back construction of her rust apron. Single cream pocket on front, crossed cream ties at back. Frame waist to head. Start with her turned a quarter left, continue toward a back view and hold the crossed ties. Keep the same garments and workshop. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": [
+        {
+          "file": "study-33-ref-1.jpg",
+          "label": "인물 참조"
+        },
+        {
+          "file": "study-33-ref-2.jpg",
+          "label": "앞치마 앞면 도안"
+        },
+        {
+          "file": "study-33-ref-3.jpg",
+          "label": "앞치마 뒷면 도안"
+        },
+        {
+          "file": "study-33-ref-4.jpg",
+          "label": "앞 테이크에서 추출한 연결 참조"
+        }
+      ]
+    },
+    {
+      "id": "study-34",
+      "title": "옆얼굴의 작은 점",
+      "topic": "연결",
+      "prompt": "Fixed portrait of an adult woman with a small dark beauty mark high on her anatomical left cheek, short chestnut hair, plain blue collar, neutral light. Front-facing, close, steady head. Keep the small mark visible. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "왼뺨의 작은 점을 기준으로 정면과 사선 얼굴을 연결한다. 화면 좌우가 달라져도 같은 뺨의 같은 자리에 남는지 본다.",
+      "check": "정면에서 사선으로 바뀌어도 점이 인물 기준 같은 쪽에 있는가. 얼굴 동일성은 별도로 검토한다",
+      "edit": "눈썹·귀·옷깃도 함께 보며 점 하나만으로 인물 동일성을 단정하지 않는다.",
+      "result": "정면에서 화면 오른쪽에 보이던 점이 고개를 돌릴 때에도 인물의 왼쪽 뺨에 남습니다. 사선에서 코와 귀 사이로 점이 드러나고 짧은 갈색 머리와 파란 옷깃도 두 컷에서 이어집니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "인물·참조·연속성",
+      "parts": [
+        {
+          "label": "컷 1",
+          "start": 0,
+          "prompt": "Fixed portrait of an adult woman with a small dark beauty mark high on her anatomical left cheek, short chestnut hair, plain blue collar, neutral light. Front-facing, close, steady head. Keep the small mark visible. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "컷 2",
+          "start": 6.0,
+          "prompt": "Fixed portrait of an adult woman with a small dark beauty mark high on her anatomical left cheek, short chestnut hair, plain blue collar, neutral light. Turn to a three-quarter view with her left cheek toward camera. Preserve her facial proportions and the original side of the mark. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": [
+        {
+          "file": "study-34-ref-1.jpg",
+          "label": "앞 테이크에서 추출한 연결 참조"
+        }
+      ]
+    },
+    {
+      "id": "study-35",
+      "title": "젖은 배달복, 같은 목소리",
+      "topic": "연결",
+      "prompt": "An adult bicycle courier in a teal jacket stands under a shop awning, waist-up. In Korean say “도착했어요.” Fixed view, no music or titles. The jacket is dry and matte; her voice is low and unhurried. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "한 배달원이 비가 오기 전과 그친 뒤 같은 문장을 말한다. 앞 테이크의 얼굴과 음성을 참조하고 재킷 상태만 바꾼다.",
+      "check": "같은 사람의 마른 옷·젖은 옷을 별도 상태로 주고 두 테이크에서 얼굴·말소리를 비교한다",
+      "edit": "젖은 천의 반사와 음성의 높이·속도를 각각 비교한다.",
+      "result": "청록 재킷과 어깨끈, 뒤쪽 차양이 두 컷에 이어집니다. 뒤 컷의 얼굴과 옷에는 작은 반사가 보이지만 천이 젖었다는 차이는 약합니다. 같은 음성을 참조한 뒤 컷도 자동 전사에서 “도착했어요”로 잡혔습니다. 화자 동일성은 따로 측정하지 않았습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "인물·참조·연속성",
+      "parts": [
+        {
+          "label": "컷 1",
+          "start": 0,
+          "prompt": "An adult bicycle courier in a teal jacket stands under a shop awning, waist-up. In Korean say “도착했어요.” Fixed view, no music or titles. The jacket is dry and matte; her voice is low and unhurried. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "컷 2",
+          "start": 6.0,
+          "prompt": "An adult bicycle courier in a teal jacket stands under a shop awning, waist-up. In Korean say “도착했어요.” Fixed view, no music or titles. After the shower, the same jacket is visibly damp. Keep the same person and match the reference voice on the same line. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": "앞 컷의 음성과 마지막 구도를 함께 참조했습니다."
+        }
+      ],
+      "references": [
+        {
+          "file": "study-35-ref-1.jpg",
+          "label": "앞 테이크에서 추출한 연결 참조"
+        }
+      ]
+    },
+    {
+      "id": "study-36",
+      "title": "종이 인형에서 점토 인형으로",
+      "topic": "연결",
+      "prompt": "A tiny original teal fox figurine with a single white star on its left ear, triangular nose and stubby tail stands on an ivory shelf. It slowly nods. Show it as folded colored paper, with visible creases. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "왼쪽 귀에 흰 별이 있는 청록색 여우 인형을 종이와 점토로 촬영한다. 재질이 바뀌어도 귀·꼬리와 별이 같은 위치인지 살핀다.",
+      "check": "같은 자체 캐릭터를 두 재질로 만들고 색·실루엣·식별 표식 중 무엇이 유지되는지 본다",
+      "edit": "같은 각도의 프레임에서 주름과 손자국만 달라졌는지 본다.",
+      "result": "두 컷 모두 청록색 여우와 뾰족한 귀·꼬리, 밝은 선반이 이어집니다. 뒤 컷에서 고개를 크게 숙이지만 얼굴과 몸에 각진 면이 남아 점토 재질로 바뀌었다는 인상은 약합니다. 귀의 작은 흰 별도 명확하지 않습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "인물·참조·연속성",
+      "parts": [
+        {
+          "label": "컷 1",
+          "start": 0,
+          "prompt": "A tiny original teal fox figurine with a single white star on its left ear, triangular nose and stubby tail stands on an ivory shelf. It slowly nods. Show it as folded colored paper, with visible creases. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "컷 2",
+          "start": 6.0,
+          "prompt": "A tiny original teal fox figurine with a single white star on its left ear, triangular nose and stubby tail stands on an ivory shelf. It slowly nods. Show it as hand-shaped matte clay, keeping the same silhouette, teal color and single white ear marking. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": [
+        {
+          "file": "study-36-ref-1.jpg",
+          "label": "앞 테이크에서 추출한 연결 참조"
+        }
+      ]
+    },
+    {
+      "id": "study-37",
+      "title": "문이 반쯤 열린 다음 컷",
+      "topic": "연결",
+      "prompt": "A blue door opens into a room lit warm amber. Fixed low shot includes shoes and door bottom. One person pushes gently on the door. Start closed, open to a thirty-degree gap, pause with the left foot on the threshold. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "파란 문이 조금 열린 채 한 사람이 문턱에 멈춘다. 앞 컷 끝을 참조해 빛의 틈과 발 위치를 다음 컷으로 넘긴다.",
+      "check": "앞 컷 끝과 다음 컷 시작에서 문 각도, 발 위치, 문 너머 빛이 이어지는가",
+      "edit": "문 모서리, 발끝, 바닥의 빛줄기를 한 프레임에서 함께 비교한다.",
+      "result": "첫 컷 끝에서 벌어진 파란 문과 문턱의 신발, 바닥으로 뻗는 빛줄기가 다음 컷의 시작에도 남습니다. 뒤 컷에서는 문이 더 열리면서 사람이 앞으로 걸어 나옵니다. 발이 처음 닿는 쪽은 문에 가려져 있습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "인물·참조·연속성",
+      "parts": [
+        {
+          "label": "컷 1",
+          "start": 0,
+          "prompt": "A blue door opens into a room lit warm amber. Fixed low shot includes shoes and door bottom. One person pushes gently on the door. Start closed, open to a thirty-degree gap, pause with the left foot on the threshold. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "컷 2",
+          "start": 6.0,
+          "prompt": "A blue door opens into a room lit warm amber. Fixed low shot includes shoes and door bottom. One person pushes gently on the door. Begin at the same open gap and shoe position. The person steps through; keep the warm strip of light continuous. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": [
+        {
+          "file": "study-37-ref-1.jpg",
+          "label": "앞 테이크에서 추출한 연결 참조"
+        }
+      ]
+    },
+    {
+      "id": "study-38",
+      "title": "식탁 사진이 정하는 것",
+      "topic": "A/B",
+      "prompt": "An adult sits at a small dining table. Locked medium shot, one quiet sideways glance, daylight. Use both supplied references. Use both pictures as visual inspiration. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "실내와 얼굴을 각각 담은 입력 사진 두 장을 쓴다. 자유롭게 참고하라는 지시와 공간·신원을 나눠 맡긴 지시를 비교한다.",
+      "check": "같은 시작 장면에서 장소 참조와 인물 참조의 역할을 나눴을 때 배경·얼굴이 서로 섞이는가",
+      "edit": "벽·탁자 형태와 얼굴 특징을 따로 보며 한쪽만 이어진 경우도 기록한다.",
+      "result": "같은 두 이미지를 준 A에서는 오른쪽에 다른 사람의 어깨와 머리가 들어옵니다. 역할을 나눈 B는 한 사람을 정면에 두고, 빨간 봉투·나무 식탁·뒤쪽 선반을 한 공간에 담습니다. 두 판 모두 검은 앞머리와 청회색 셔츠는 유지합니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "인물·참조·연속성",
+      "parts": [
+        {
+          "label": "테이크 A",
+          "start": 0,
+          "prompt": "An adult sits at a small dining table. Locked medium shot, one quiet sideways glance, daylight. Use both supplied references. Use both pictures as visual inspiration. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "테이크 B",
+          "start": 6.0,
+          "prompt": "An adult sits at a small dining table. Locked medium shot, one quiet sideways glance, daylight. Use both supplied references. Use the room image only for table layout and lighting; use the portrait only for the sitter’s identity. Render one person, one coherent room. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": [
+        {
+          "file": "study-38-ref-1.jpg",
+          "label": "장소 참조"
+        },
+        {
+          "file": "study-38-ref-2.jpg",
+          "label": "인물 참조"
+        }
+      ]
+    },
+    {
+      "id": "study-39",
+      "title": "소매만 갈아입은 재봉사",
+      "topic": "연결",
+      "prompt": "A seamstress with black hair wears a charcoal apron and saturated lime-green sleeves at a beige worktable, no other green objects. Calm medium shot, hands fold plain linen. Show the original lime sleeves as she lifts the folded cloth. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "첫 테이크에서 옷소매의 색을 바꾼 참조 스틸을 만들었다. 다음 컷에서 소매와 함께 머리·얼굴·주변 물건까지 바뀌는지 본다.",
+      "check": "참조 스틸에서 소매만 고친 뒤 움직이는 장면에서도 머리·얼굴·나머지 의상이 유지되는가",
+      "edit": "편집한 스틸과 첫 프레임을 대조한 다음 손이 움직이는 중간 프레임을 본다.",
+      "result": "올리브색 소매가 두 번째 컷에서 선명한 파란색으로 바뀝니다. 어두운 앞치마·오른쪽 창문·밝은 천은 두 컷에 남습니다. 얼굴 대부분이 화면 위로 잘려 얼굴의 일치까지 판정할 수 없습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "인물·참조·연속성",
+      "parts": [
+        {
+          "label": "컷 1",
+          "start": 0,
+          "prompt": "A seamstress with black hair wears a charcoal apron and saturated lime-green sleeves at a beige worktable, no other green objects. Calm medium shot, hands fold plain linen. Show the original lime sleeves as she lifts the folded cloth. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "컷 2",
+          "start": 6.0,
+          "prompt": "Continue this exact framing of the charcoal apron and cobalt blue sleeves as the seamstress folds the pale linen again. Keep the blue fabric, the worktable, hair and room consistent with the edited reference. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": [
+        {
+          "file": "study-39-ref-1.jpg",
+          "label": "소매 색 편집 참조"
+        }
+      ]
+    },
+    {
+      "id": "study-40",
+      "title": "거울을 돌아 나오는 배우",
+      "topic": "한 컷",
+      "prompt": "An adult actor with natural asymmetry and visible skin texture turns toward a dressing-room mirror. Frame the real three-quarter face and its reflection together. Soft side light, small temple freckle, subtle uneven sheen. No beauty retouch or labels. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "실제 얼굴과 거울 속 얼굴을 한 프레임에 둔다. 배우가 고개를 돌릴 때 피부결, 작은 점, 관자놀이의 반사가 어떻게 이어지는지 본다.",
+      "check": "정면과 거울상이 동시에 보일 때 얼굴의 비대칭·피부결·광택이 과도하게 균일해지는지 본다",
+      "edit": "같은 순간의 두 얼굴을 대조하고 조명에 의한 차이와 형태 변화를 나눠 기록한다.",
+      "result": "배우가 고개를 돌리면서 왼쪽에는 실제 옆얼굴, 오른쪽에는 거울 속 정면에 가까운 얼굴이 함께 보입니다. 반사 쪽 이마와 볼에 광택이 더 강합니다. 관자놀이의 작은 점은 두 얼굴에서 동시에 식별하기 어렵습니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "인물·참조·연속성",
+      "parts": [],
+      "references": []
+    },
+    {
+      "id": "study-41",
+      "title": "빈 액자에서 시작하는 이야기",
+      "topic": "편집 비교",
+      "prompt": "A pale empty oval picture frame hangs in an otherwise furnished room. Begin with a three-second close insert of the empty frame. Hard cut to a three-second wide view that includes it above the desk. Locked views, steady light, no people or writing. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "빈 액자 근접과 방 전체를 같은 생성본에서 잘라 순서만 바꾼다. 첫 화면이 관객에게 어느 정보를 먼저 주는지 비교한다.",
+      "check": "같은 재료를 액자부터 여는 판과 방 전체부터 여는 판으로 편집해 첫 1초에 보이는 단서를 비교한다",
+      "edit": "첫 1초만 본 뒤 무엇이 빠졌는지 짐작되는지 확인한다.",
+      "result": "원본에서 약 2.92초에 빈 액자 근접이 책상·의자·스탠드가 보이는 방 전체로 바뀝니다. A의 첫 1초는 액자 속 빈 면으로 채워지고 B의 첫 1초는 방 전체에서 액자를 찾아야 합니다. 두 편집에 같은 두 구간을 사용했습니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "이야기·편집·릴스 구성",
+      "parts": [
+        {
+          "label": "편집 A",
+          "start": 0,
+          "prompt": "A pale empty oval picture frame hangs in an otherwise furnished room. Begin with a three-second close insert of the empty frame. Hard cut to a three-second wide view that includes it above the desk. Locked views, steady light, no people or writing. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": "표준 촬영 순서. 빈 액자의 근접에서 방 전체로 넘어갑니다."
+        },
+        {
+          "label": "편집 B",
+          "start": 6.0,
+          "prompt": "A pale empty oval picture frame hangs in an otherwise furnished room. Begin with a three-second close insert of the empty frame. Hard cut to a three-second wide view that includes it above the desk. Locked views, steady light, no people or writing. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": "같은 두 구간을 역순으로 연결했습니다."
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-42",
+      "title": "멈춘 시계를 다시 돌리는 세 컷",
+      "topic": "연결",
+      "prompt": "A small round green clock on a cabinet in a clockmaker's studio. One brass winding key, fixed daylight, quiet sound. Tight shot of the still second hand; leave a quiet beat. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "멈춘 초침, 열쇠를 돌리는 선택, 다시 움직이는 시침 장치를 세 구간으로 잇는다. 대사 없이 원인과 결과를 전달한다.",
+      "check": "멈춘 바늘, 주인공의 선택, 다시 움직이는 초침이 대사 없이 이어지는가. 생성 길이와 편집 사용 구간을 따로 적는다",
+      "edit": "세 구간의 시작·끝 상태를 대조하고 불필요하게 반복되는 손동작을 확인한다.",
+      "result": "시계 옆 열쇠에 손이 닿고 마지막 컷에서는 손이 물러나며 시계판이 커집니다. 처음부터 가는 초침의 방향이 움직이고 시계 소리도 잡힙니다. 열쇠를 감은 뒤에야 시계가 살아난다는 인과는 영상에서 성립하지 않습니다.",
+      "duration": 18.0,
+      "aspect": "9:16",
+      "group": "이야기·편집·릴스 구성",
+      "parts": [
+        {
+          "label": "컷 1",
+          "start": 0,
+          "prompt": "A small round green clock on a cabinet in a clockmaker's studio. One brass winding key, fixed daylight, quiet sound. Tight shot of the still second hand; leave a quiet beat. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": "MAGI-2 생성 6초 중 0~6초 전체를 사용했습니다."
+        },
+        {
+          "label": "컷 2",
+          "start": 6.0,
+          "prompt": "A small round green clock on a cabinet in a clockmaker's studio. One brass winding key, fixed daylight, quiet sound. Medium shot of the clockmaker deciding, reaching for the winding key and turning it once behind the clock. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": "MAGI-2 생성 6초 중 0~6초 전체를 사용했습니다."
+        },
+        {
+          "label": "컷 3",
+          "start": 12.0,
+          "prompt": "A small round green clock on a cabinet in a clockmaker's studio. One brass winding key, fixed daylight, quiet sound. Return to a tight face shot as the second hand begins stepping; hear three small ticks. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": "MAGI-2 생성 6초 중 0~6초 전체를 사용했습니다."
+        }
+      ],
+      "references": [
+        {
+          "file": "study-42-ref-1.jpg",
+          "label": "앞 테이크에서 추출한 연결 참조"
+        },
+        {
+          "file": "study-42-ref-2.jpg",
+          "label": "앞 테이크에서 추출한 연결 참조"
+        }
+      ]
+    },
+    {
+      "id": "study-43",
+      "title": "수건이 가리는 순간의 전환",
+      "topic": "편집 비교",
+      "prompt": "A laundress hangs a white towel across the lens, completely covering the frame halfway through. When it passes, she hangs a blue towel on the line in a brighter courtyard. Maintain the hand movement across the lens. One six-second shot; cloth sound. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "흰 수건이 렌즈를 가렸다가 다른 색의 수건이 보이는 장면을 만든다. 같은 원본에서 잘라낼 구간을 옮겨 전환의 이음새를 비교한다.",
+      "check": "같은 동작 가운데 천이 화면을 덮을 때 자른 판과 지나간 뒤 자른 판에서 위치 변화가 어떻게 읽히는가",
+      "edit": "가림이 가장 클 때와 걷힌 다음의 컷에서 손과 배경의 위치가 얼마나 튀는지 본다.",
+      "result": "흰 수건이 화면을 덮는 동안 A에서 0.5초를 덜어내면 천의 밝기만 조금 바뀝니다. B는 같은 길이를 손과 파란 수건이 보인 뒤에 덜어내 팔이 위로 튑니다. 두 수건 뒤로 같은 나무와 빨랫줄이 보여 장소가 달라졌다는 단서는 약합니다.",
+      "duration": 11.0,
+      "aspect": "9:16",
+      "group": "이야기·편집·릴스 구성",
+      "parts": [
+        {
+          "label": "편집 A",
+          "start": 0,
+          "prompt": "A laundress hangs a white towel across the lens, completely covering the frame halfway through. When it passes, she hangs a blue towel on the line in a brighter courtyard. Maintain the hand movement across the lens. One six-second shot; cloth sound. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": "천이 화면을 가릴 때 다음 구간으로 자릅니다."
+        },
+        {
+          "label": "편집 B",
+          "start": 5.5,
+          "prompt": "A laundress hangs a white towel across the lens, completely covering the frame halfway through. When it passes, she hangs a blue towel on the line in a brighter courtyard. Maintain the hand movement across the lens. One six-second shot; cloth sound. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": "같은 테이크에서 천이 지난 뒤에 자릅니다."
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-44",
+      "title": "가상의 향수병 세 컷",
+      "topic": "연결",
+      "prompt": "Original unbranded amber perfume bottle with a blue square cap, no lettering, on a gray stone plinth in a pale gallery. Wide establishing view, visitor walks past, bottle stays still. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "상표 없는 호박색 향수병을 공간 전체, 유리 질감, 제품 전체 순으로 촬영한다. 파란 뚜껑을 세 컷의 공통 단서로 삼는다.",
+      "check": "전신 크기의 장소 소개, 질감 근접, 병의 끝 구도에서 같은 병 모양과 강조색이 유지되는가",
+      "edit": "뚜껑 모서리와 병의 세로 비율을 기준으로 컷 사이의 모양을 확인한다.",
+      "result": "첫 컷은 관람객이 지나가는 전시실을 보여주고 두 번째 컷은 유리의 굽은 가장자리까지 다가갑니다. 세 번째 컷에서 잘렸던 병 바닥이 다시 보입니다. 호박색 몸통과 파란 뚜껑은 세 컷에서 이어지지만 마지막에도 병이 조금씩 커집니다.",
+      "duration": 18.0,
+      "aspect": "9:16",
+      "group": "이야기·편집·릴스 구성",
+      "parts": [
+        {
+          "label": "컷 1",
+          "start": 0,
+          "prompt": "Original unbranded amber perfume bottle with a blue square cap, no lettering, on a gray stone plinth in a pale gallery. Wide establishing view, visitor walks past, bottle stays still. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "컷 2",
+          "start": 6.0,
+          "prompt": "Original unbranded amber perfume bottle with a blue square cap, no lettering, on a gray stone plinth in a pale gallery. Macro insert of rippled amber glass and the corner of the blue cap with grazing side light. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "컷 3",
+          "start": 12.0,
+          "prompt": "Original unbranded amber perfume bottle with a blue square cap, no lettering, on a gray stone plinth in a pale gallery. A clean medium hero shot of the entire same bottle, centered with room above it. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": [
+        {
+          "file": "study-44-ref-1.jpg",
+          "label": "앞 테이크에서 추출한 연결 참조"
+        },
+        {
+          "file": "study-44-ref-2.jpg",
+          "label": "앞 테이크에서 추출한 연결 참조"
+        }
+      ]
+    },
+    {
+      "id": "study-45",
+      "title": "자막이 손을 가리는 순간",
+      "topic": "편집 비교",
+      "prompt": "Vertical overhead demonstration on pale gray paper. A pair of adult hands opens a little coral case and shows a round blue button inside at center. Keep the upper quarter empty for a caption. Slowly turn the case. No graphic text, music or speech. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "같은 손 시연 위에 같은 자막을 두 번 얹는다. 시연을 가리는 중앙 배치와 촬영 때 남겨 둔 위쪽 여백을 바로 비교한다.",
+      "check": "같은 9:16 시연에 같은 자막을 얹고 배치만 바꿔 손·상품·문장 가림을 비교한다. 렌더 후 누락·겹침도 확인한다",
+      "edit": "릴스용 파일에서 손·상품이 보이는지 재생하고 자막의 줄바꿈과 잘림도 본다.",
+      "result": "케이스가 열리며 파란 버튼이 화면 중앙 아래에 드러납니다. A는 같은 높이에 자막이 걸려 버튼과 손 일부를 가리고 B에서는 글자가 회색 여백으로 올라갑니다. 손동작과 음원은 같은 테이크입니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "이야기·편집·릴스 구성",
+      "parts": [
+        {
+          "label": "편집 A",
+          "start": 0,
+          "prompt": "Vertical overhead demonstration on pale gray paper. A pair of adult hands opens a little coral case and shows a round blue button inside at center. Keep the upper quarter empty for a caption. Slowly turn the case. No graphic text, music or speech. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": "장면 중앙에 시연 자막을 얹었습니다."
+        },
+        {
+          "label": "편집 B",
+          "start": 6.0,
+          "prompt": "Vertical overhead demonstration on pale gray paper. A pair of adult hands opens a little coral case and shows a round blue button inside at center. Keep the upper quarter empty for a caption. Slowly turn the case. No graphic text, music or speech. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": "같은 문장을 위쪽 여백으로 옮겼습니다."
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "study-46",
+      "title": "같은 계단, 밤에서 아침으로",
+      "topic": "연결",
+      "prompt": "A flight of six terracotta steps with a blue handrail and a white arched doorway. Fixed centered composition, empty street. Night, amber lamp at the arch, still pavement. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "파란 난간이 있는 계단을 밤과 아침으로 잇는다. 같은 카메라 자리와 소실점을 유지하고 광원과 시간대만 달라지도록 했다.",
+      "check": "시간대를 바꾸되 카메라 위치와 계단 소실점을 유지하면 두 컷이 같은 장소로 읽히는가",
+      "edit": "계단 양쪽 모서리를 맞춰 본 뒤 햇빛·램프·그림자 변화를 살핀다.",
+      "result": "아치 꼭대기와 가운데 난간, 계단 모서리가 앞뒤 컷에서 거의 같은 자리에 있습니다. 뒤 컷에서는 벽이 푸르게 밝아지고 입구 위 램프가 어두워지지만, 계단 안쪽의 따뜻한 빛은 여전히 강합니다.",
+      "duration": 12.0,
+      "aspect": "9:16",
+      "group": "이야기·편집·릴스 구성",
+      "parts": [
+        {
+          "label": "컷 1",
+          "start": 0,
+          "prompt": "A flight of six terracotta steps with a blue handrail and a white arched doorway. Fixed centered composition, empty street. Night, amber lamp at the arch, still pavement. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "컷 2",
+          "start": 6.0,
+          "prompt": "A flight of six terracotta steps with a blue handrail and a white arched doorway. Fixed centered composition, empty street. Morning, cool daylight from the left, lamp off. Preserve camera location, stair edges, vanishing point and blue rail. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": [
+        {
+          "file": "study-46-ref-1.jpg",
+          "label": "앞 테이크에서 추출한 연결 참조"
+        }
+      ]
+    },
+    {
+      "id": "study-47",
+      "title": "한 장소에서 세 번 울리는 종",
+      "topic": "연결",
+      "prompt": "Same quiet shop entrance, a brass bell suspended from the top of a green door, a pale counter beneath. Stationary camera and soft indoor room tone. The shop opens; door moves slightly and the brass bell rings once. Hold the doorway. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "초록 가게 문에 달린 황동 종을 세 컷에서 반복한다. 문을 열고, 소포를 건네고, 손님이 나가는 사건을 소리로 연결한다.",
+      "check": "여러 클립에 같은 환경음과 소품 모티프를 두고, 도입·전환·결말의 반복이 구분되는가",
+      "edit": "매 컷 종의 위치와 울린 횟수, 환경음이 끊기는 시점을 확인한다.",
+      "result": "앞 컷은 문이 열리고, 가운데 컷은 카운터 위 소포, 끝 컷은 문이 다시 흔들리는 모습을 담습니다. 세 컷 모두 위쪽 종이 남습니다. 자동 음향 분류는 첫 컷과 끝 컷에서 종을, 가운데 컷 후반에는 유리 부딪힘을 높게 잡았습니다. 소포를 건네거나 손님이 떠나는 동작은 뚜렷하지 않습니다.",
+      "duration": 18.0,
+      "aspect": "9:16",
+      "group": "이야기·편집·릴스 구성",
+      "parts": [
+        {
+          "label": "컷 1",
+          "start": 0,
+          "prompt": "Same quiet shop entrance, a brass bell suspended from the top of a green door, a pale counter beneath. Stationary camera and soft indoor room tone. The shop opens; door moves slightly and the brass bell rings once. Hold the doorway. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "컷 2",
+          "start": 6.0,
+          "prompt": "Same quiet shop entrance, a brass bell suspended from the top of a green door, a pale counter beneath. Stationary camera and soft indoor room tone. A parcel passes across the counter as the door swings. Hear one short ring from that same bell. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        },
+        {
+          "label": "컷 3",
+          "start": 12.0,
+          "prompt": "Same quiet shop entrance, a brass bell suspended from the top of a green door, a pale counter beneath. Stationary camera and soft indoor room tone. The customer leaves, the door settles, the bell rings once more and becomes still. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+          "note": ""
+        }
+      ],
+      "references": [
+        {
+          "file": "study-47-ref-1.jpg",
+          "label": "앞 테이크에서 추출한 연결 참조"
+        },
+        {
+          "file": "study-47-ref-2.jpg",
+          "label": "앞 테이크에서 추출한 연결 참조"
+        }
+      ]
+    },
+    {
+      "id": "study-48",
+      "title": "현실의 부엌에 솟는 종이 파도",
+      "topic": "한 컷",
+      "prompt": "A kitchen cook looks up as a wave made entirely of folded white paper rises from a dry mixing bowl. Utensils, fruit, counters and windows remain ordinary and still. Hold on the paper crest collapsing into the bowl. Gentle paper rustle, one continuous shot. Vertical 9:16 composition. Six seconds, natural timing. Original scene, no branding, no captions, no music.",
+      "direction": "평범한 주방의 그릇에서 흰 종이 파도 하나가 솟는다. 주변 물건이 제자리에 있어야 작은 비현실적 사건의 크기가 읽힌다.",
+      "check": "한 가지 비현실적인 현상만 일어나고 나머지 공간·사람의 동작·카메라 반응은 읽을 수 있게 남는가",
+      "edit": "파도만 움직이는 순간과 주변 물체까지 함께 변형되는 순간을 구분한다.",
+      "result": "그릇에서 흰 종이 끝이 먼저 나오고 약 3초에 큰 파도 모양으로 말립니다. 요리사는 고개와 입을 움직여 반응하고 뒤 수납장·창·조리대는 제자리에 남습니다. 마지막에는 종이가 다시 그릇 안으로 낮아집니다.",
+      "duration": 6.0,
+      "aspect": "9:16",
+      "group": "이야기·편집·릴스 구성",
+      "parts": [],
+      "references": []
+    },
     {
       "id": "brass-key",
       "title": "손에서 손으로",
@@ -13,7 +1264,10 @@
       "edit": "편집할 때는 접촉 직전과 직후 프레임에서 손과 태그를 대조하고, 사용할 시작·끝 시간을 원본 길이와 별도로 적습니다.",
       "result": "열쇠가 카운터를 따라 움직이다 근접 구도로 바뀝니다. 받는 손은 화면에 남고, 붉은 태그가 두 겹처럼 보입니다. 마지막에 카운터만 남기려던 지시는 부분적으로 구현됐습니다.",
       "duration": 6,
-      "aspect": "9:16"
+      "aspect": "9:16",
+      "group": "첫 공개 장면",
+      "parts": [],
+      "references": []
     },
     {
       "id": "last-light",
@@ -25,7 +1279,10 @@
       "edit": "회차를 이어 만들 때는 인물의 얼굴과 작업복, 창 위치를 기준 자산으로 기록합니다. 의상이 젖거나 분장이 달라지면 적용 컷을 표시하고 대사 컷의 음성 참조도 함께 확인합니다.",
       "result": "약 2초에 눈이 먼저 들리고 이어 고개가 창 쪽으로 돌아갑니다. 얼굴에 닿는 따뜻한 빛은 첫 프레임부터 보여서 빛의 이동보다 반응 순서가 선명합니다.",
       "duration": 6,
-      "aspect": "9:16"
+      "aspect": "9:16",
+      "group": "첫 공개 장면",
+      "parts": [],
+      "references": []
     },
     {
       "id": "rain-ticket",
@@ -37,7 +1294,10 @@
       "edit": "세로 편집본에서는 벤치와 표 위에 글자가 겹치는지 마지막 프레임에서 확인합니다. 자막이 있는 버전은 렌더한 파일을 재생하면서 빠진 줄과 겹치는 구간을 대조합니다.",
       "result": "인물이 잠깐 벤치를 가린 뒤 화면이 다시 비고 붉은 표가 떠올랐다가 좌석에 떨어집니다. 표의 색과 벤치가 마지막까지 장면의 기준으로 남습니다.",
       "duration": 6,
-      "aspect": "9:16"
+      "aspect": "9:16",
+      "group": "첫 공개 장면",
+      "parts": [],
+      "references": []
     }
   ]
 }

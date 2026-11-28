@@ -1,6 +1,8 @@
 ---
 import Screening from "../components/Screening.astro";
 import release from "../data/release.json";
+const featured =
+  release.scenes.find((scene) => scene.id === "study-02") ?? release.scenes[0];
 ---
 
-<Screening current={release.scenes[0]} />
+<Screening current={featured} />
