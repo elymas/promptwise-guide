@@ -1,0 +1,11 @@
+---
+import Screening from "../../components/Screening.astro";
+import release from "../../data/release.json";
+export const getStaticPaths = () =>
+  release.scenes.map((current) => ({
+    params: { id: current.id },
+    props: { current },
+  }));
+---
+
+<Screening current={Astro.props.current} />

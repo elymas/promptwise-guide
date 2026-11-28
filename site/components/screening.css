@@ -1,0 +1,258 @@
+:root {
+  color-scheme: light;
+  --paper: #f6f3eb;
+  --ink: #20241e;
+  --rule: #c8c9bc;
+  --accent: #ad421e;
+  font-family: "Helvetica Neue", Arial, "Apple SD Gothic Neo", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  scroll-behavior: smooth;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+button {
+  cursor: pointer;
+}
+.wrap {
+  width: min(1160px, 90%);
+  margin: auto;
+}
+.mast,
+.row,
+.subhead,
+footer .wrap,
+.folio,
+.spec {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+header {
+  border-bottom: 1px solid var(--ink);
+}
+.mast {
+  height: 76px;
+}
+.word {
+  font-weight: 900;
+  font-size: clamp(19px, 3vw, 32px);
+  letter-spacing: -0.07em;
+}
+.word i {
+  color: var(--accent);
+}
+nav {
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+}
+.screen {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.78fr) 1.22fr;
+  gap: clamp(34px, 6vw, 95px);
+  padding: 46px 0 60px;
+  align-items: start;
+}
+.picture {
+  background: #161a16;
+  overflow: hidden;
+}
+.picture video {
+  display: block;
+  aspect-ratio: 9/16;
+  width: 100%;
+  height: auto;
+  max-height: 74vh;
+  object-fit: contain;
+}
+.folio,
+.spec,
+small,
+footer {
+  font:
+    500 12px/1.6 ui-monospace,
+    monospace;
+}
+.folio {
+  padding: 10px 0;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  color: var(--accent);
+}
+h1 {
+  font-size: clamp(38px, 4.8vw, 70px);
+  letter-spacing: -0.075em;
+  line-height: 1.14;
+  word-break: keep-all;
+  margin: 28px 0 14px;
+}
+.lede,
+.check p {
+  line-height: 1.75;
+  word-break: keep-all;
+}
+.lede {
+  font-size: 17px;
+  margin: 0 0 24px;
+}
+.subhead {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 8px;
+}
+h2 {
+  font-size: 18px;
+  letter-spacing: -0.05em;
+  margin: 0;
+}
+.subhead button {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 13px;
+}
+.script {
+  font:
+    16px/1.65 Georgia,
+    serif;
+  margin: 12px 0 24px;
+}
+.check p {
+  margin: 6px 0 20px;
+  font-size: 15px;
+}
+.spec {
+  border-top: 1px solid var(--rule);
+  padding-top: 12px;
+  flex-wrap: wrap;
+}
+.spec a {
+  font-weight: bold;
+  color: var(--accent);
+}
+#collection {
+  border-top: 2px solid;
+  padding: 18px 0 44px;
+}
+.row h2 {
+  font-size: 26px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 20px;
+}
+.tile {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  border: 1px solid var(--rule);
+  padding: 10px;
+}
+.tile.selected {
+  border-color: var(--accent);
+}
+.tile img {
+  width: 56px;
+  height: 76px;
+  object-fit: cover;
+}
+.tile small {
+  color: #665c4f;
+}
+.tile h3 {
+  font-size: 17px;
+  letter-spacing: -0.04em;
+  margin: 4px 0;
+}
+.tile b {
+  margin-left: auto;
+}
+footer {
+  border-top: 1px solid var(--rule);
+  padding: 18px 0 28px;
+}
+.sr,
+.skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .screen {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 22px 0 30px;
+  }
+  .picture video {
+    max-height: 58vh;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .mast {
+    height: 58px;
+  }
+  nav {
+    gap: 14px;
+  }
+  .folio {
+    padding-top: 8px;
+  }
+  h1 {
+    margin-top: 16px;
+  }
+  .spec {
+    gap: 8px;
+  }
+  footer .wrap {
+    flex-wrap: wrap;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+}
+.observation {
+  border-left: 2px solid var(--accent);
+  padding-left: 12px;
+  color: #46483e;
+}
+.observation strong {
+  font-size: 12px;
+  color: var(--accent);
+  margin-right: 6px;
+}
+.check details {
+  margin: 0 0 14px;
+}
+.check summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+.check details p {
+  margin: 8px 0;
+}

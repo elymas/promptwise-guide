@@ -1,0 +1,168 @@
+---
+import release from "../data/release.json";
+import "./screening.css";
+type Scene = (typeof release.scenes)[number];
+interface Props {
+  current: Scene;
+}
+const { current } = Astro.props;
+const root = import.meta.env.BASE_URL.replace(/\/$/, "") + "/";
+const films = root + "films/";
+const index = release.scenes.findIndex((scene) => scene.id === current.id);
+const number = (n: number) => String(n + 1).padStart(2, "0");
+---
+
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{current.title} · FRAME / NOTES</title>
+    <meta name="description" content={current.direction} />
+    <link rel="icon" href={root + "favicon.svg"} />
+    <meta
+      property="og:image"
+      content={new URL(films + current.id + ".jpg", Astro.site).href}
+    />
+    <link
+      rel="canonical"
+      href={new URL(root + "scenes/" + current.id + "/", Astro.site).href}
+    />
+  </head>
+  <body>
+    <a class="skip" href="#scene">
+      본문으로
+    </a>
+    <header>
+      <div class="wrap mast">
+        <a class="word" href={root}>
+          FRAME <i>/</i> NOTES
+        </a>
+        <nav>
+          <a href="#collection">장면 목록</a>
+          <a href="#prompt">프롬프트</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap" id="scene">
+      <section class="screen">
+        <div class="picture">
+          <video
+            controls
+            playsinline
+            preload="metadata"
+            poster={films + current.id + ".jpg"}
+            aria-label={current.title + " 예시 영상"}
+            width="720"
+            height="1280"
+          >
+            <source src={films + current.id + ".mp4"} type="video/mp4" />
+          </video>
+        </div>
+        <div class="desk">
+          <div class="folio">
+            <span>
+              장면 {number(index)} / {number(release.scenes.length - 1)}
+            </span>
+            <span>{current.topic}</span>
+          </div>
+          <h1>{current.title}</h1>
+          <p class="lede">{current.direction}</p>
+          <section id="prompt">
+            <div class="subhead">
+              <h2>생성 프롬프트</h2>
+              <button type="button" data-copy>
+                복사
+              </button>
+            </div>
+            <p class="script" lang="en">
+              {current.prompt}
+            </p>
+            <span role="status" class="sr"></span>
+          </section>
+          <section class="check">
+            <h2>영상에서 볼 점</h2>
+            <p>{current.check}</p>
+            <p class="observation">
+              <strong>이번 테이크</strong> {current.result}
+            </p>
+            <details>
+              <summary>다음 촬영·편집에 적용하기</summary>
+              <p>{current.edit}</p>
+            </details>
+          </section>
+          <div class="spec">
+            <span>Tein · MAGIC-2</span>
+            <span>
+              {current.aspect} · {current.duration}초
+            </span>
+            <a href={films + current.id + ".mp4"} download>
+              MP4 저장 ↓
+            </a>
+          </div>
+        </div>
+      </section>
+      <section id="collection">
+        <div class="row">
+          <h2>장면 목록</h2>
+          <span>{release.scenes.length}편</span>
+        </div>
+        <div class="grid">
+          {release.scenes.map((scene, i) => (
+            <a
+              class:list={["tile", { selected: scene.id === current.id }]}
+              href={root + "scenes/" + scene.id + "/"}
+              aria-current={scene.id === current.id ? "page" : undefined}
+            >
+              <img src={films + scene.id + ".jpg"} alt="" loading="lazy" />
+              <div>
+                <small>
+                  {number(i)}　{scene.topic}
+                </small>
+                <h3>{scene.title}</h3>
+              </div>
+              <b aria-hidden="true">↗</b>
+            </a>
+          ))}
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>FRAME / NOTES</span>
+        <span>
+          분석 기준 {release.sourceDate} · 편집{" "}
+          <time datetime={release.updatedAt}>
+            {new Intl.DateTimeFormat("ko-KR", {
+              dateStyle: "short",
+              timeStyle: "short",
+              timeZone: "Asia/Seoul",
+            }).format(new Date(release.updatedAt))}
+          </time>{" "}
+          KST
+        </span>
+      </div>
+    </footer>
+    <script>
+      const button = document.querySelector<HTMLButtonElement>("[data-copy]");
+      button?.addEventListener("click", async () => {
+        const prompt = document.querySelector(".script")?.textContent;
+        const status = document.querySelector("[role=status]");
+        if (!prompt || !status) return;
+        try {
+          await navigator.clipboard.writeText(prompt);
+          button.textContent = "복사됨";
+          status.textContent = "프롬프트를 복사했습니다.";
+        } catch {
+          const range = document.createRange();
+          range.selectNodeContents(document.querySelector(".script")!);
+          const selection = window.getSelection();
+          selection?.removeAllRanges();
+          selection?.addRange(range);
+          status.textContent = "선택한 프롬프트를 복사하세요.";
+          button.textContent = "텍스트 선택됨";
+        }
+      });
+    </script>
+  </body>
+</html>

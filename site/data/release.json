@@ -1,0 +1,43 @@
+{
+  "sourceDate": "2026-11-29",
+  "updatedAt": "2026-11-29T08:10:25+09:00",
+  "model": "magi-2",
+  "scenes": [
+    {
+      "id": "brass-key",
+      "title": "손에서 손으로",
+      "topic": "컷의 연결",
+      "prompt": "Vertical close-up on a walnut hotel counter at dusk. A clerk in a navy sleeve slides one brass key with a round red tag from left to right. A guest in a cream sleeve reaches from the right. Cut on contact to a closer side angle. The guest lifts the same key in the right hand. End on the empty counter. Warm practical light, natural key scrape and one soft clink. No speech, music, letters or overlays.",
+      "direction": "받는 손이 열쇠에 닿는 순간을 두 구도의 공통 동작으로 썼습니다. 앞 컷이 끝날 때와 다음 컷이 시작할 때의 손, 소품 수량, 이동 방향을 맞추는 연습입니다.",
+      "check": "접촉 전후를 멈춰 보고 열쇠의 고리와 태그가 같은 손으로 이어지는지 확인하세요.",
+      "edit": "편집할 때는 접촉 직전과 직후 프레임에서 손과 태그를 대조하고, 사용할 시작·끝 시간을 원본 길이와 별도로 적습니다.",
+      "result": "열쇠가 카운터를 따라 움직이다 근접 구도로 바뀝니다. 받는 손은 화면에 남고, 붉은 태그가 두 겹처럼 보입니다. 마지막에 카운터만 남기려던 지시는 부분적으로 구현됐습니다.",
+      "duration": 6,
+      "aspect": "9:16"
+    },
+    {
+      "id": "last-light",
+      "title": "빛을 따라간 시선",
+      "topic": "반응의 타이밍",
+      "prompt": "Vertical portrait of an adult ceramicist working beside a window at blue hour. Locked medium close shot, hands smoothing the rim of a clay bowl. A thin stripe of amber sunlight slides across her cheek. Her hands pause, then her eyes lift toward the window before her head turns. Hold on that small reaction. Soft wheel hum and distant birds, no dialogue, music or typography.",
+      "direction": "반응을 손의 정지, 눈의 이동, 고개의 회전으로 나눴습니다. 같은 인물의 다른 컷을 만들 때는 기준 의상과 광원 방향도 함께 기록합니다.",
+      "check": "빛이 닿기 전과 후의 손끝·눈·고개를 차례로 보세요.",
+      "edit": "회차를 이어 만들 때는 인물의 얼굴과 작업복, 창 위치를 기준 자산으로 기록합니다. 의상이 젖거나 분장이 달라지면 적용 컷을 표시하고 대사 컷의 음성 참조도 함께 확인합니다.",
+      "result": "약 2초에 눈이 먼저 들리고 이어 고개가 창 쪽으로 돌아갑니다. 얼굴에 닿는 따뜻한 빛은 첫 프레임부터 보여서 빛의 이동보다 반응 순서가 선명합니다.",
+      "duration": 6,
+      "aspect": "9:16"
+    },
+    {
+      "id": "rain-ticket",
+      "title": "표 한 장이 남은 자리",
+      "topic": "소품의 도입과 회수",
+      "prompt": "Vertical static shot in a quiet blue tiled railway waiting room. Frame a yellow wooden bench centrally with generous space above. A single red paper ticket is pinned beneath a traveler's black glove on the bench. The traveler picks up the glove and exits left. A draft lifts the same red ticket and drops it back onto the yellow seat. Hold on the ticket for the last second. Rain outside, paper rustle, no legible text, no music or voices.",
+      "direction": "붉은 표와 노란 벤치를 처음부터 함께 보여줍니다. 인물이 나간 뒤 같은 자리를 한 박자 더 남겨 표의 움직임으로 장면을 끝냅니다.",
+      "check": "마지막 프레임에서 표가 남는 위치를 확인하고, 자막을 얹을 때 그 자리를 비워 두세요.",
+      "edit": "세로 편집본에서는 벤치와 표 위에 글자가 겹치는지 마지막 프레임에서 확인합니다. 자막이 있는 버전은 렌더한 파일을 재생하면서 빠진 줄과 겹치는 구간을 대조합니다.",
+      "result": "인물이 잠깐 벤치를 가린 뒤 화면이 다시 비고 붉은 표가 떠올랐다가 좌석에 떨어집니다. 표의 색과 벤치가 마지막까지 장면의 기준으로 남습니다.",
+      "duration": 6,
+      "aspect": "9:16"
+    }
+  ]
+}

@@ -1,40 +1,26 @@
 # FRAME / NOTES
 
-An independent Korean directing guide and attributed PromptWise reference library, with newly generated Claire educational examples published as 480p drafts.
+세로 영상 한 편과 그 영상을 만든 프롬프트를 함께 읽는 한국어 연출 노트다. 각 장면에 연출 의도, 실제 테이크에서 관찰한 결과, MP4 다운로드를 제공한다. [공개 사이트](https://elymas.github.io/promptwise-guide/)
 
-Site: https://elymas.github.io/promptwise-guide/
+## 실행
 
-## Development
-
-Requires Node.js 22.12+ and pnpm 9.
+Node 22.12 이상과 pnpm 9를 사용한다.
 
 ```sh
 pnpm install --frozen-lockfile
 pnpm dev
 pnpm build
-pnpm preview
 ```
 
-Astro static output. The GitHub Pages project base is `/promptwise-guide/`. `main` publishes through `.github/workflows/deploy.yml`; workflow setup follows the existing `elymas.github.io` hub's Astro/Actions conventions. No backend or generation credentials are used by this site.
+Astro는 `site/`에서 페이지를 만들고 `release-assets/`의 공개 미디어를 포함한다. 배포 단위는 `dist/`이며 GitHub Actions가 main의 변경을 Pages에 게시한다.
 
-## Content
+## 콘텐츠 갱신
 
-- 2026-11-18 scan: numbered source pages 1–500, 29 HTTP 200, 471 HTTP 404, zero request errors.
-- 29 archived HTML pages, 28 unique base pages; duplicate 002/014 omitted from catalog.
-- 29 content versions and 270 copy blocks after including the separate 025 replacement.
-- PW-106 added on 2026-11-18. PW-087 differs only in newline transport, not normalized text.
-- Counts include templates, short instructions and examples; they do not count completed videos.
-- `src/data/catalog.json` and `public/data/catalog.json` contain the same attributed public catalog.
-- `src/data/media.json` is the source of truth for generated examples. Planned, draft and reviewed media are distinct; a schematic diagram is never presented as a generated result.
+`prompt-collection/publication/frame-notes/`에서 장면과 미디어를 편집한다. 마지막 분석일은 `sourceDate`, 편집을 마친 시각은 시간대가 포함된 `updatedAt`이다. 새 영상은 Tein MCP의 `magi-2`로 생성하고, 제출한 문장과 실제 테이크의 관찰을 기록한다. 릴스용 MP4는 장면별로 받을 수 있다.
 
-Source project: `/Users/masterp/orca/projects/fanvue-initiate/library/prompts/` (local authoring reference; not required for builds). Source audit and export scripts live in that project's `tools/prompts/`.
+수집 프로젝트의 공개본 확정 명령은 최신 점검 보고서의 날짜·해시, 개별 미디어 해시와 필수 항목을 검사한 뒤 이 저장소를 갱신한다. 공개 데이터와 영상 사본으로 CI가 독립 빌드한다. 로컬 검토는 아래 명령을 쓴다.
 
-For updates: run the source scan, review changes, ingest, update the Korean guide, run the catalog exporter, synchronize the two public catalog copies, then build. Source snapshots and generated private job receipts stay outside this repository. Never add API keys, signed generation download URLs or account details.
-
-## Attribution
-
-Original reference text: PromptWise (`https://promptwise-free.vercel.app/`). Individual blocks link to their source and retain content hashes. The 025 archive differs from the current remote page; both versions are labeled. Third-party reference text/assets are not relicensed as open source. This is not an official PromptWise, IDALL or Tein site.
-
-## Example production
-
-New examples feature the adult fictional Claire Yoon (27). Eight approximately 6-second silent 16:9 examples are published as 480p drafts, with per-clip observations. The story example illustrates a midpoint performance, not an entire five-step story. Prior Fanvue videos are not reused. Generation and publication status are recorded in the media manifest. The provider returns 864×496 H.264 drafts; public copies are fit and padded to 854×480 without stretching or adding audio. 720p final production remains subject to draft review and its separate budget.
+```sh
+python3 scripts/sync-publication.py --collection ../prompt-collection
+pnpm build
+```
