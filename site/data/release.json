@@ -2,6 +2,12 @@
   "sourceDate": "2026-11-29",
   "updatedAt": "2026-11-29T08:45:32+09:00",
   "model": "magi-2",
+  "reel": {
+    "scene": "study-45",
+    "file": "study-45-v2.mp4",
+    "poster": "study-45-v2.jpg",
+    "seconds": 15.767
+  },
   "scenes": [
     {
       "id": "study-01",

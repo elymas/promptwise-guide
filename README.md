@@ -18,7 +18,7 @@ Astro는 `site/`에서 페이지를 만들고 `release-assets/`의 공개 미디
 
 `prompt-collection/publication/frame-notes/`에서 장면과 미디어를 편집한다. 마지막 분석일은 `sourceDate`, 편집을 마친 시각은 시간대가 포함된 `updatedAt`이다. 새 영상은 Tein MCP의 `magi-2`로 생성하고, 제출한 문장과 실제 테이크의 관찰을 기록한다. 릴스용 MP4는 장면별로 받을 수 있다.
 
-수집 프로젝트의 공개본 확정 명령은 최신 점검 보고서의 날짜·해시, 개별 미디어 해시와 필수 항목을 검사한 뒤 이 저장소를 갱신한다. 공개 데이터와 영상 사본으로 CI가 독립 빌드한다. 로컬 검토는 아래 명령을 쓴다.
+수집 프로젝트의 공개본 확정 명령은 최신 점검 보고서의 날짜·해시, 개별 미디어 해시와 필수 항목을 검사한 뒤 이 저장소를 갱신한다. 홈 화면 릴스는 `reels/claire-redesign/pilot-45`의 검증 해시를 확인한 뒤 `release-assets/reels/`로 복사하고, 표지는 ffmpeg로 0.5초 프레임을 추출한다. 공개 데이터와 영상 사본으로 CI가 독립 빌드한다. 로컬 검토는 아래 명령을 쓴다.
 
 ```sh
 python3 scripts/sync-publication.py --collection ../prompt-collection

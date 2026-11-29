@@ -19,10 +19,16 @@ type Scene = Omit<(typeof release.scenes)[number], "parts" | "references"> & {
 const groups = Array.from(new Set(release.scenes.map((scene) => scene.group)));
 interface Props {
   current: Scene;
+  reel?: typeof release.reel;
 }
-const { current } = Astro.props;
+const { current, reel } = Astro.props;
 const root = import.meta.env.BASE_URL.replace(/\/$/, "") + "/";
 const films = root + "films/";
+const scenePage = root + "scenes/" + current.id + "/";
+const video = reel ? root + "reels/" + reel.file : films + current.id + ".mp4";
+const poster = reel
+  ? root + "reels/" + reel.poster
+  : films + current.id + ".jpg";
 const index = release.scenes.findIndex((scene) => scene.id === current.id);
 const number = (n: number) => String(n + 1).padStart(2, "0");
 ---
@@ -37,11 +43,11 @@ const number = (n: number) => String(n + 1).padStart(2, "0");
     <link rel="icon" href={root + "favicon.svg"} />
     <meta
       property="og:image"
-      content={new URL(films + current.id + ".jpg", Astro.site).href}
+      content={new URL(poster, Astro.site).href}
     />
     <link
       rel="canonical"
-      href={new URL(root + "scenes/" + current.id + "/", Astro.site).href}
+      href={new URL(reel ? root : scenePage, Astro.site).href}
     />
   </head>
   <body>
@@ -66,12 +72,12 @@ const number = (n: number) => String(n + 1).padStart(2, "0");
             controls
             playsinline
             preload="metadata"
-            poster={films + current.id + ".jpg"}
-            aria-label={current.title + " 예시 영상"}
+            poster={poster}
+            aria-label={current.title + (reel ? " 릴스" : " 예시 영상")}
             width="720"
             height="1280"
           >
-            <source src={films + current.id + ".mp4"} type="video/mp4" />
+            <source src={video} type="video/mp4" />
           </video>
         </div>
         <div class="desk">
@@ -83,7 +89,13 @@ const number = (n: number) => String(n + 1).padStart(2, "0");
           </div>
           <h1>{current.title}</h1>
           <p class="lede">{current.direction}</p>
-          {current.parts.length > 1 && (
+          {reel && (
+            <p class="reel-note">
+              Claire Yoon이 이 장면을 {reel.seconds.toFixed(1)}초 릴스로
+              설명합니다. <a href={scenePage}>원본 A/B 영상 보기 ↗</a>
+            </p>
+          )}
+          {!reel && current.parts.length > 1 && (
             <div class="chapters" aria-label="영상 구간">
               {current.parts.map((part) => (
                 <button type="button" data-seek={part.start}>
@@ -160,11 +172,11 @@ const number = (n: number) => String(n + 1).padStart(2, "0");
             </details>
           </section>
           <div class="spec">
-            <span>Tein · MAGIC-2</span>
+            <span>{reel ? "FRAME / NOTES 릴스" : "Tein · MAGIC-2"}</span>
             <span>
-              {current.aspect} · {current.duration}초
+              {current.aspect} · {reel ? reel.seconds.toFixed(1) : current.duration}초
             </span>
-            <a href={films + current.id + ".mp4"} download>
+            <a href={video} download>
               MP4 저장 ↓
             </a>
           </div>

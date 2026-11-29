@@ -140,7 +140,8 @@ h2 {
   padding-top: 12px;
   flex-wrap: wrap;
 }
-.spec a {
+.spec a,
+.reel-note a {
   font-weight: bold;
   color: var(--accent);
 }

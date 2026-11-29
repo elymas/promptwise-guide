@@ -4,6 +4,7 @@ import hashlib
 import json
 import re
 import shutil
+import subprocess
 from datetime import date, datetime
 from pathlib import Path
 
@@ -74,7 +75,24 @@ expected = {media.name for media in inputs}
 for stale in destination.iterdir():
     if stale.suffix in ('.mp4', '.jpg') and stale.name not in expected:
         stale.unlink()
+# shortcut: one home reel, fixed to the approved Claire redesign of study-45; move to release.json when more reels publish.
+reel_scene, reel_dir = 'study-45', publication / 'reels/claire-redesign/pilot-45'
+reel_mp4 = reel_dir / 'study-45-v2.mp4'
+reel_check = json.loads((reel_dir / 'verification.json').read_text())
+if reel_scene not in seen or hashlib.sha256(reel_mp4.read_bytes()).hexdigest() != reel_check['sha256']:
+    raise SystemExit('Reel differs from its verified copy.')
+reels = SITE / 'release-assets/reels'
+shutil.rmtree(reels, ignore_errors=True)
+reels.mkdir()
+shutil.copyfile(reel_mp4, reels / reel_mp4.name)
+poster = reel_mp4.with_suffix('.jpg').name
+# 0.5s holds the opening question card, which works as the hook poster.
+subprocess.run(['ffmpeg', '-v', 'error', '-ss', '0.5', '-i', str(reel_mp4), '-frames:v', '1',
+                '-vf', 'scale=720:-2', '-q:v', '3', str(reels / poster)], check=True)
+
 public = {key: release[key] for key in ('sourceDate', 'updatedAt', 'model')}
+public['reel'] = {'scene': reel_scene, 'file': reel_mp4.name, 'poster': poster,
+                  'seconds': reel_check['seconds']}
 public['scenes'] = entries
 (SITE / 'site/data/release.json').write_text(json.dumps(public, ensure_ascii=False, indent=2) + '\n')
 print(f'Synced {len(entries)} scenes from {source_date}.')
